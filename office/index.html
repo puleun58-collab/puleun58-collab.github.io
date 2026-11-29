@@ -828,6 +828,15 @@
  ]
 };
 
+  var state = { data: null, roomId: null, offline: false };
+
+  var $ = function(id){ return document.getElementById(id); };
+  var esc = function(v){
+    return String(v == null ? "" : v)
+      .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+      .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+  };
+
   /* ---------- 날짜 ---------- */
   function kstToday(){
     var s = new Date().toLocaleDateString("en-CA", {timeZone:"Asia/Seoul"}); // YYYY-MM-DD
