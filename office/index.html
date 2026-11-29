@@ -187,6 +187,12 @@
     background:var(--ok); box-shadow:0 0 0 2px #FFFCF7;
   }
   .pin .pill .em{font-size:12px; line-height:1; display:inline-block; transform:translateY(.5px)}
+  .pin .pill .pbadge{
+    display:inline-block; font-size:9.5px; font-weight:900; letter-spacing:-.02em; line-height:1.4;
+    color:#8A6A33; background:rgba(201,160,99,.2); border-radius:999px; padding:1px 5px;
+  }
+  .pin .pill.has-badge{padding:5px 8px; gap:4px}
+  .pin.is-active .pill .pbadge{background:rgba(255,248,236,.22); color:#FFEFD8}
   .pin[data-state="warn"] .pill::after{background:var(--gold)}
   .pin[data-state="alert"] .pill::after{background:var(--warn)}
   .pin.is-active .pill{background:#2B2519; color:#FFF8EC; border-color:#2B2519; box-shadow:0 8px 18px -8px rgba(43,37,25,.85)}
@@ -196,8 +202,55 @@
   @media (max-width:380px){
     .pin .pill{font-size:10.5px; padding:4px 8px; gap:4px}
     .pin .pill .em{font-size:11px}
+    .pin .pill .pbadge{font-size:9px; padding:1px 4px}
     .pin .pill::after{top:-2px; right:-2px; width:8px; height:8px}
   }
+  /* 아주 좁은 화면(320~360px)에서 알약+수치 칩이 지도 프레임 밖으로 넘치지 않게 */
+  @media (max-width:360px){
+    .pin .pill{font-size:9.5px; padding:3px 6px; gap:3px}
+    .pin .pill .em{font-size:10px}
+    .pin .pill .pbadge{font-size:8px; padding:1px 3px}
+  }
+
+  /* briefing card */
+  .bri{margin-top:12px; padding:0; overflow:hidden}
+  .bri-head{display:flex; align-items:center; gap:9px; width:100%; text-align:left; background:none; border:0; padding:13px 14px; cursor:pointer}
+  .bri-head .em{font-size:15px; line-height:1}
+  .bri-head .t{flex:1; min-width:0}
+  .bri-head .t b{display:block; font-size:12.5px; font-weight:800; letter-spacing:-.01em}
+  .bri-head .t span{display:block; font-size:10.5px; color:var(--muted); font-weight:600; margin-top:2px;
+    white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .bri-date{flex:0 0 auto; font-size:10px; font-weight:900; color:#8A7452; background:rgba(251,239,217,.9);
+    border-radius:999px; padding:3px 8px}
+  .bri-date.is-pending{background:rgba(198,84,63,.11); color:#B4442F}
+  .bri-caret{flex:0 0 auto; font-size:10px; color:#B3A38E; font-weight:800; transition:transform .2s ease}
+  .bri.is-open .bri-caret{transform:rotate(180deg)}
+  .bri-list{border-top:1px solid var(--line); padding:5px 5px 7px}
+  .bri-item{display:flex; align-items:flex-start; gap:9px; padding:9px 8px}
+  .bri-item + .bri-item{border-top:1px solid rgba(93,72,44,.07)}
+  .bri-num{width:18px; height:18px; flex:0 0 18px; border-radius:50%; background:var(--accent-soft);
+    color:#A2732F; font-size:10px; font-weight:900; display:grid; place-items:center; margin-top:1px}
+  .bri-b{flex:1; min-width:0}
+  .bri-tag{display:inline-block; font-size:9.5px; font-weight:900; letter-spacing:-.01em; color:#8A6A33;
+    background:rgba(201,160,99,.16); border-radius:999px; padding:2px 7px; margin-bottom:3px}
+  .bri-tt{display:block; font-size:12.5px; font-weight:800; letter-spacing:-.01em; line-height:1.4}
+  .bri-n{display:block; font-size:10.5px; color:var(--muted); font-weight:600; margin-top:2px; line-height:1.45}
+
+  /* sparkline */
+  .spark{background:linear-gradient(162deg,#FFFBF3 0%,#FDF2E0 100%);
+    border:1px solid rgba(201,160,99,.26); border-radius:16px; padding:12px 13px 11px;
+    box-shadow:0 1px 2px rgba(120,90,50,.05)}
+  .spark-top{display:flex; align-items:baseline; justify-content:space-between; gap:8px}
+  .spark-t{font-size:11.5px; font-weight:800; letter-spacing:-.01em; color:#5B5140}
+  .spark-u{font-size:10px; font-weight:900; color:#A98A5F; background:rgba(255,255,255,.72);
+    border:1px solid rgba(201,160,99,.3); border-radius:999px; padding:2px 7px}
+  .spark-svg{display:block; width:100%; height:auto; margin-top:6px}
+  .spark-x{font-size:9px; font-weight:700; fill:#9C8B74}
+  .spark-s{font-size:8.5px; font-weight:700; fill:#B3A38E}
+  .spark-v{font-size:9.5px; font-weight:900; fill:#7A5C33}
+  .spark-foot{display:flex; align-items:baseline; justify-content:space-between; gap:8px; margin-top:5px}
+  .spark-note{font-size:10px; color:#9C8B74; font-weight:600; line-height:1.45}
+  .spark-peak{font-size:9.5px; font-weight:800; color:#A2732F; white-space:nowrap}
 
   /* overview list */
   .overview{margin-top:6px; padding:0 1px}
@@ -365,6 +418,8 @@
       <div class="chips" id="heroChips"></div>
     </section>
 
+    <section class="card bri" id="briefingCard" aria-label="오늘의 브리핑" hidden></section>
+
     <div class="filters" role="group" aria-label="목록 필터">
       <button class="fchip" type="button" id="filterAll" aria-pressed="true"><span class="em">🏢</span>전체 파트</button>
       <button class="fchip" type="button" id="filterFocus" aria-pressed="false"><span class="em">📌</span>확인·대기<span class="fcount" id="focusCount">0</span></button>
@@ -424,7 +479,40 @@
  "owner": "하건님",
  "snapshot": "2026-11-30",
  "snapshotLabel": "11.30",
- "updatedLabel": "05:48 기준",
+ "updatedLabel": "06:35 기준",
+ "briefing": {
+  "date": "2026-11-29",
+  "label": "11.29",
+  "title": "11/29 08시 · 홈판 키워드 5선",
+  "note": "오늘(11/30) 08:00 브리핑 대기 중 — 직전 11/29 브리핑",
+  "items": [
+   {
+    "tag": "제도",
+    "title": "12월 달라지는 제도 총정리 (4시간 반차 바로 퇴근)",
+    "note": "12/10 근로기준법 개정 · 유류세 연장 · 12월 말 소멸 혜택"
+   },
+   {
+    "tag": "AI·테크",
+    "title": "내 PC에서 공짜로 쓰는 로컬 AI 'AI:GO 2.0'",
+    "note": "래블업 코워크 실행형 에이전트 · OS 샌드박스 보안"
+   },
+   {
+    "tag": "쇼핑",
+    "title": "네이버 '예약N예약' 연말 최대 50% 반값 기획전",
+    "note": "월·목 10시 선착순 쿠폰(최대 2만원) · 12/23까지"
+   },
+   {
+    "tag": "생활경제",
+    "title": "쿠팡·11번가 블프 마감 & 홈플러스 67개 점포 휴업",
+    "note": "11/29 밤 종료 특가 · 대체 마트(이마트·롯데마트) 정상영업"
+   },
+   {
+    "tag": "스포츠",
+    "title": "피겨 신지아 NHK 트로피 역전 우승 & 이강인 3호골",
+    "note": "4년 만의 한국 선수 우승 · 유영 동메달 · 이강인 엘체전 골"
+   }
+  ]
+ },
  "hero": {
   "title": "하건님, 오늘은 <mark>당첨자 발표 5건</mark>부터 확인해요",
   "sub": "11/30 오늘 발표 — 체험단 4건 · 정책퀴즈 1건. 지도 위 핀을 누르면 그 자리의 파트가 바로 열려요."
@@ -451,6 +539,7 @@
    "id": "content",
    "emoji": "🖥️",
    "name": "콘텐츠실",
+   "badge": "7,241뷰",
    "zone": "모니터·책상",
    "tagline": "네이버 클립 · 블로그 — 어제 5/5 발행 완료, 오늘 10시부터 다시 5회 라인",
    "pin": {
@@ -472,6 +561,43 @@
      "tone": "warn"
     }
    ],
+   "sparkline": {
+    "title": "최근 5일 · 발행 클립 조회수",
+    "unit": "회",
+    "note": "그날 발행 편 조회수 합 · 확인된 편 기준(11/28~29 스튜디오 실측)",
+    "points": [
+     {
+      "day": "11.25",
+      "value": 437,
+      "sub": "4/5편",
+      "note": "4/5편 · 홈플러스 221"
+     },
+     {
+      "day": "11.26",
+      "value": 1517,
+      "sub": "3/5편",
+      "note": "3/5편 · 김도영 770"
+     },
+     {
+      "day": "11.27",
+      "value": 5151,
+      "sub": "5/5편",
+      "note": "5/5편 · 임찬규 3,170"
+     },
+     {
+      "day": "11.28",
+      "value": 59,
+      "sub": "3편",
+      "note": "삭제 2편 제외 · 박하나 48"
+     },
+     {
+      "day": "11.29",
+      "value": 246,
+      "sub": "4/5편",
+      "note": "4/5편 · 이강인 128"
+     }
+    ]
+   },
    "metrics": [
     {
      "label": "클립 팔로워",
@@ -555,10 +681,11 @@
    "id": "revenue",
    "emoji": "💰",
    "name": "수익화실",
+   "badge": "대기8",
    "zone": "트로피·금고 코너",
    "tagline": "크몽 · Gumroad · 미리캔버스 — 판매중 1건 · 승인 대기 8건",
    "pin": {
-    "x": 20,
+    "x": 22,
     "y": 85
    },
    "alert": true,
@@ -661,10 +788,11 @@
    "id": "benefit",
    "emoji": "🎁",
    "name": "영끌·체험실",
+   "badge": "발표4",
    "zone": "선물상자·택배 코너",
    "tagline": "네이버페이 · 체험단 — 오늘(11/30) 당첨자 발표 4건",
    "pin": {
-    "x": 81,
+    "x": 78,
     "y": 85
    },
    "alert": false,
@@ -682,6 +810,43 @@
      "tone": "ok"
     }
    ],
+   "sparkline": {
+    "title": "최근 6일 · 네이버페이 당일 적립",
+    "unit": "원",
+    "note": "하루 적립 합계(오전+오후) · 잔액 변화와 월 누적 대조",
+    "points": [
+     {
+      "day": "11.24",
+      "value": 62,
+      "note": "+61 · +1"
+     },
+     {
+      "day": "11.25",
+      "value": 85,
+      "note": "+68 · +17"
+     },
+     {
+      "day": "11.26",
+      "value": 128,
+      "note": "+98 · +30 최고"
+     },
+     {
+      "day": "11.27",
+      "value": 91,
+      "note": "+74 · +17"
+     },
+     {
+      "day": "11.28",
+      "value": 78,
+      "note": "+67 · +11"
+     },
+     {
+      "day": "11.29",
+      "value": 50,
+      "note": "+31 · +19"
+     }
+    ]
+   },
    "metrics": [
     {
      "label": "네이버페이 11월",
@@ -769,6 +934,7 @@
    "id": "entry",
    "emoji": "🎯",
    "name": "응모실",
+   "badge": "발표1",
    "zone": "다트·보드 코너",
    "tagline": "공모전 · 경품 전수 접수 — 11/30~12/03 발표 5건",
    "pin": {
@@ -846,6 +1012,7 @@
    "id": "studio",
    "emoji": "🛠️",
    "name": "스튜디오",
+   "badge": "정상",
    "zone": "노트북·미니서버",
    "tagline": "계산기 3종 · 루트 허브 · GitHub 8개 리포",
    "pin": {
@@ -1060,6 +1227,8 @@
       return '<span class="chip ' + esc(s.tone || "") + '"><i></i><b>' + esc(s.value) + '</b>' + esc(s.label) + '</span>';
     }).join("");
 
+    renderBriefing(data);
+
     /* 탭 */
     var tabs = ['<button class="tab" type="button" role="tab" data-room="" aria-selected="' + (state.roomId ? "false" : "true") + '"><span class="em">🏢</span>오피스</button>'];
     tabs = tabs.concat(rooms.map(function(r){
@@ -1068,15 +1237,8 @@
     }));
     $("tabs").innerHTML = tabs.join("");
 
-    /* 핀 */
-    $("pins").innerHTML = rooms.map(function(r){
-      var p = r.pin || {x:50, y:50};
-      var stat = r.alert ? "alert" : ((r.status || []).some(function(s){ return s.tone === "warn"; }) ? "warn" : "ok");
-      return '<button class="pin' + (r.alert ? " is-alert" : "") + '" type="button" data-room="' + esc(r.id) + '"' +
-        ' data-state="' + stat + '" style="left:' + esc(p.x) + '%;top:' + esc(p.y) + '%"' +
-        ' aria-label="' + esc(r.name + " 열기") + '">' +
-        '<span class="pill"><span class="em">' + esc(r.emoji) + '</span>' + esc(r.name) + '</span></button>';
-    }).join("");
+    /* 핀 (이모지 + 방 이름 + 핵심 수치 칩) */
+    $("pins").innerHTML = rooms.map(pinMarkup).join("");
 
     /* 한눈에 목록 */
     $("roomRows").innerHTML = rooms.map(function(r){
@@ -1134,6 +1296,130 @@
         '</div>';
     }).join("");
     return '<div class="block"><h4>목표 진행률</h4><div class="progs">' + rows + '</div></div>';
+  }
+
+  /* ---------- 🏷️ 지도 핀 알약의 핵심 수치 ---------- */
+  function pinMarkup(r){
+    var p = r.pin || {x:50, y:50};
+    var stat = r.alert ? "alert" : ((r.status || []).some(function(s){ return s.tone === "warn"; }) ? "warn" : "ok");
+    var badge = r.badge ? '<span class="pbadge">' + esc(r.badge) + '</span>' : "";
+    return '<button class="pin' + (r.alert ? " is-alert" : "") + '" type="button" data-room="' + esc(r.id) + '"' +
+      ' data-state="' + stat + '" style="left:' + esc(p.x) + '%;top:' + esc(p.y) + '%"' +
+      ' aria-label="' + esc(r.name + " 열기") + '">' +
+      '<span class="pill' + (r.badge ? " has-badge" : "") + '"><span class="em">' + esc(r.emoji) + '</span>' +
+      esc(r.name) + badge + '</span></button>';
+  }
+
+  /* ---------- 📈 최근 며칠 미니 그래프 ---------- */
+  function fmtShort(n){
+    var v = Number(n);
+    if(!isFinite(v)) return String(n == null ? "" : n);
+    if(Math.abs(v) >= 10000){
+      var man = v / 10000;
+      var s = (Math.round(man * 10) / 10).toString();
+      return s.replace(/\.0$/, "") + "만";
+    }
+    return fmtNum(v);
+  }
+
+  function renderSpark(room){
+    var sp = room && room.sparkline;
+    var pts = (sp && sp.points) || [];
+    if(!pts.length) return "";
+
+    var uid = "sp_" + String(room.id || "x").replace(/[^a-z0-9]/gi, "");
+    var W = 300, H = 120, padX = 8, top = 18, base = 86;
+    var span = W - padX * 2;
+    var step = span / pts.length;
+    var max = 0, peak = -1, maxIdx = 0;
+    pts.forEach(function(p, i){
+      var v = Number(p.value) || 0;
+      if(i === 0 || v > max){ max = v; maxIdx = i; }
+      if(peak < 0 || v > peak) peak = v;
+    });
+    if(!(max > 0)) max = 1;
+    var bw = Math.min(34, step * 0.6);
+    var hasSub = pts.some(function(p){ return !!p.sub; });
+
+    var bars = pts.map(function(p, i){
+      var v = Number(p.value) || 0;
+      var h = Math.max(2, Math.round((v / max) * (base - top)));
+      var cx = padX + step * (i + 0.5);
+      var y = base - h;
+      var last = (i === pts.length - 1);
+      return '<rect x="' + (cx - bw / 2).toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + bw.toFixed(1) +
+          '" height="' + h + '" rx="' + Math.min(5, bw / 2).toFixed(1) + '" fill="url(#' + uid + (last ? 'b' : 'a') + ')"></rect>' +
+        '<text class="spark-v" x="' + cx.toFixed(1) + '" y="' + (y - 4).toFixed(1) + '" text-anchor="middle">' +
+          esc(fmtShort(v)) + '</text>' +
+        '<text class="spark-x" x="' + cx.toFixed(1) + '" y="' + (base + 14) + '" text-anchor="middle">' +
+          esc(p.day || "") + '</text>' +
+        (p.sub ? '<text class="spark-s" x="' + cx.toFixed(1) + '" y="' + (base + 26) + '" text-anchor="middle">' +
+          esc(p.sub) + '</text>' : "");
+    }).join("");
+
+    var peakP = pts[maxIdx] || {};
+    var foot =
+      '<div class="spark-foot">' +
+        '<span class="spark-note">' + esc(sp.note || "") + '</span>' +
+        '<span class="spark-peak">최고 ' + esc(fmtShort(peak)) + ' · ' + esc(peakP.day || "") + '</span>' +
+      '</div>';
+
+    return '<div class="block"><div class="spark">' +
+      '<div class="spark-top"><span class="spark-t">' + esc(sp.title || "최근 추이") + '</span>' +
+        '<span class="spark-u">' + esc(sp.unit || "") + '</span></div>' +
+      '<svg class="spark-svg" viewBox="0 0 ' + W + ' ' + (hasSub ? H : H - 6) + '" role="img" aria-label="' +
+        esc((sp.title || "최근 추이") + " " + pts.map(function(p){ return (p.day || "") + " " + fmtShort(p.value); }).join(", ")) + '">' +
+        '<defs>' +
+          '<linearGradient id="' + uid + 'a" x1="0" y1="0" x2="0" y2="1">' +
+            '<stop offset="0" stop-color="#DFBB83"></stop><stop offset="1" stop-color="#C9905A"></stop></linearGradient>' +
+          '<linearGradient id="' + uid + 'b" x1="0" y1="0" x2="0" y2="1">' +
+            '<stop offset="0" stop-color="#E6A468"></stop><stop offset="1" stop-color="#B9713F"></stop></linearGradient>' +
+        '</defs>' +
+        '<line x1="' + padX + '" y1="' + base + '" x2="' + (W - padX) + '" y2="' + base +
+          '" stroke="rgba(93,72,44,.14)" stroke-width="1"></line>' +
+        bars +
+      '</svg>' + foot +
+    '</div></div>';
+  }
+
+  /* ---------- 📰 오늘의 브리핑 카드 ---------- */
+  function renderBriefing(data){
+    var el = $("briefingCard");
+    if(!el) return;
+    var b = data && data.briefing;
+    var items = (b && b.items) || [];
+    if(!b || !items.length){ el.hidden = true; el.innerHTML = ""; return; }
+
+    var pending = !!(b.date && b.date !== kstToday());
+    var rows = items.map(function(it, i){
+      return '<div class="bri-item"><span class="bri-num">' + (i + 1) + '</span>' +
+        '<span class="bri-b">' +
+          (it.tag ? '<span class="bri-tag">' + esc(it.tag) + '</span>' : "") +
+          '<span class="bri-tt">' + esc(it.title || "") + '</span>' +
+          (it.note ? '<span class="bri-n">' + esc(it.note) + '</span>' : "") +
+        '</span></div>';
+    }).join("");
+
+    el.innerHTML =
+      '<button class="bri-head" type="button" id="briToggle" aria-expanded="false" aria-controls="briList">' +
+        '<span class="em">📰</span>' +
+        '<span class="t"><b>오늘의 브리핑</b><span>' + esc(b.note || b.title || "") + '</span></span>' +
+        '<span class="bri-date' + (pending ? " is-pending" : "") + '">' + esc(b.label || mmdd(b.date)) + '</span>' +
+        '<span class="bri-caret">▾</span>' +
+      '</button>' +
+      '<div class="bri-list" id="briList" hidden>' + rows + '</div>';
+
+    el.hidden = false;
+    var btn = $("briToggle");
+    var list = $("briList");
+    if(btn && list){
+      btn.addEventListener("click", function(){
+        var open = list.hidden;
+        list.hidden = !open;
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+        el.classList.toggle("is-open", open);
+      });
+    }
   }
 
   /* ---------- 확인 대기 모아보기 ---------- */
@@ -1294,6 +1580,7 @@
         '<button class="close" type="button" id="closeRoom" aria-label="닫기">✕</button>' +
       '</div>' +
       (chips ? '<div class="chips small">' + chips + '</div>' : "") +
+      renderSpark(room) +
       renderProgress(room.progress) +
       (metrics ? '<div class="block"><h4>지표</h4><div class="metrics">' + metrics + '</div></div>' : "") +
       (tasks ? '<div class="block"><h4>할 일</h4><div class="tasks">' + tasks + '</div></div>' : "") +
