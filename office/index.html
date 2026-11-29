@@ -1305,7 +1305,7 @@
     var badge = r.badge ? '<span class="pbadge">' + esc(r.badge) + '</span>' : "";
     return '<button class="pin' + (r.alert ? " is-alert" : "") + '" type="button" data-room="' + esc(r.id) + '"' +
       ' data-state="' + stat + '" style="left:' + esc(p.x) + '%;top:' + esc(p.y) + '%"' +
-      ' aria-label="' + esc(r.name + " 열기") + '">' +
+      ' aria-label="' + esc(r.name + (r.badge ? " · " + r.badge : "") + " 열기") + '">' +
       '<span class="pill' + (r.badge ? " has-badge" : "") + '"><span class="em">' + esc(r.emoji) + '</span>' +
       esc(r.name) + badge + '</span></button>';
   }
