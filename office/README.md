@@ -47,7 +47,7 @@ python3 tools/sync_office_fallback.py --check   # 검사만 (다르면 exit 1)
   - `metrics` — 지표 타일 (2열)
   - `tasks` — 할 일 (`state`: `done` | `todo` | `warn`). `영끌·체험실`(`benefit`)·`응모실`(`entry`)의 tasks에는
     **접수한 체험단·공모전·경품의 당첨자 발표일**을 날짜순으로 올리고, 오늘 발표는 `warn`으로 둡니다(지난 발표일은 걷어냅니다).
-    `todo`·`warn` 항목은 상단 `📌 확인·대기만` 필터 목록에 그대로 모입니다.
+    `todo`·`warn` 항목은 상단 `📌 확인 대기` 필터 목록에 그대로 모입니다.
   - `links` — 바로가기 버튼 (`url` 은 검증된 주소만)
 - `deadlines[]` — 다가오는 일정. 각 항목은 `dueDate`(`YYYY-MM-DD`, 구 필드 `due` 도 같이 둠)와
   `roomId`(`content` | `revenue` | `benefit` | `entry` | `studio`), 표시용 `room`(방 이름), `note` 를 가집니다.
@@ -58,7 +58,7 @@ python3 tools/sync_office_fallback.py --check   # 검사만 (다르면 exit 1)
 ## 상단 필터
 
 - `🏢 전체 파트` — 기본 화면(히어로 · 지도 · 5개 파트 목록 · 다가오는 일정).
-- `📌 확인·대기만 (N)` — 전 방의 `todo`·`warn` 항목과 오늘(D-DAY) 일정만 한 목록으로 모읍니다.
+- `📌 확인 대기 (N)` — 전 방의 `todo`·`warn` 항목과 오늘(D-DAY) 일정만 한 목록으로 모읍니다.
   이때 지도와 5개 파트 목록은 숨기고, 각 줄을 탭하면 해당 방이 열립니다. N 은 그 목록의 항목 수입니다.
   같은 방에 오늘 D-DAY 일정이 있으면 그 방의 '오늘' 할 일은 중복 표시하지 않습니다.
 
