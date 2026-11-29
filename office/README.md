@@ -10,7 +10,7 @@ office/
   data.json               수치·마감·바로가기 데이터 (매일 갱신하는 파일)
   manifest.webmanifest    PWA 설정 (홈 화면 추가)
   assets/
-    office-room.png       3D 아이소메트릭 오피스 (원본 1402×1122)
+    office-room.png       3D 아이소메트릭 남자 작업실 · 치이카와 캐릭터 (원본 1402×1122)
     office-room.webp      같은 이미지 경량본 (97KB, 우선 로드)
     apple-touch-icon.png  180×180 (iOS 홈 화면 아이콘)
     icon-192.png / icon-512.png
