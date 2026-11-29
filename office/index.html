@@ -295,7 +295,7 @@
     <div class="badge"><img src="./assets/apple-touch-icon.png" alt="HG Office 로고"></div>
     <div class="brand">
       <h1>HG Office</h1>
-      <p id="brandSub">푸른오피스 · 5개 파트 가동 중</p>
+      <p id="brandSub">하건오피스 · 5개 파트 가동 중</p>
     </div>
     <button class="stamp" id="stamp" type="button" title="탭하면 data.json을 다시 불러옵니다">
       <span class="sdot"></span><span class="word">SNAPSHOT · </span><b id="snapDate">11.29</b>
@@ -320,7 +320,7 @@
       <div class="mapframe">
         <picture>
           <source srcset="./assets/office-room.webp" type="image/webp">
-          <img src="./assets/office-room.png" alt="아이보리·우드톤 3D 아이소메트릭 오피스. 책상에서 일하는 연분홍 ㄴ 모양 캐릭터(정다진)와 5개 구역" width="1200" height="960">
+          <img src="./assets/office-room.png" alt="크림·우드톤 3D 아이소메트릭 남자 작업실. 다크 월넛 책상의 게이밍 체어에 앉아 모니터로 일하는 흰색 치이카와 캐릭터(정다진)와 5개 구역" width="1200" height="960">
         </picture>
         <div class="pins" id="pins"></div>
       </div>
@@ -344,10 +344,6 @@
       <div class="week-list" id="weekList"></div>
     </section>
 
-    <div class="foot">
-      <p><b>홈 화면에 추가</b> — 사파리에서 이 페이지를 연 뒤 <span class="kbd">공유</span> → <span class="kbd">홈 화면에 추가</span>를 누르면 앱처럼 전체 화면으로 열립니다.</p>
-      <p>수치는 <b>data.json</b> 한 파일에만 있으니, 매일 08시 브리핑에서 이 파일만 갱신하면 화면이 그대로 따라옵니다.</p>
-    </div>
     <p class="credit">HG Office · puleun58-collab.github.io/office</p>
   </main>
 </div>
@@ -374,7 +370,7 @@
    "tone": "ok"
   },
   {
-   "value": "4",
+   "value": "3",
    "label": "이번 주 마감",
    "tone": "warn"
   },
@@ -392,8 +388,8 @@
    "zone": "모니터·책상",
    "tagline": "네이버 클립 · 블로그 · 오클챌 — 하루 5회 발행 라인",
    "pin": {
-    "x": 22,
-    "y": 58,
+    "x": 38,
+    "y": 48,
     "label": "top"
    },
    "alert": false,
@@ -480,9 +476,9 @@
    "zone": "차트·금고 코너",
    "tagline": "크몽 · Gumroad · 미리캔버스 — 판매중 1건 · 승인 대기 8건",
    "pin": {
-    "x": 66,
-    "y": 40,
-    "label": "top"
+    "x": 83,
+    "y": 37,
+    "label": "left"
    },
    "alert": true,
    "status": [
@@ -564,8 +560,8 @@
    "zone": "선물상자·택배 코너",
    "tagline": "네이버페이 · 무신사 · 체험단 — 오늘 8건 신청",
    "pin": {
-    "x": 80,
-    "y": 52,
+    "x": 87,
+    "y": 69,
     "label": "left"
    },
    "alert": false,
@@ -653,8 +649,8 @@
    "zone": "다트·보드 코너",
    "tagline": "공모전 · 경품 전수 접수 — 매일 09:00 루틴",
    "pin": {
-    "x": 71,
-    "y": 15,
+    "x": 49,
+    "y": 30,
     "label": "right"
    },
    "alert": false,
@@ -727,8 +723,8 @@
    "zone": "노트북·미니서버",
    "tagline": "계산기 3종 · 루트 허브 · GitHub 8개 리포",
    "pin": {
-    "x": 66,
-    "y": 74,
+    "x": 13,
+    "y": 62,
     "label": "right"
    },
    "alert": false,
@@ -818,12 +814,6 @@
    "note": "#870614 외 승인 대기"
   },
   {
-   "title": "HG Office 홈 화면 추가",
-   "due": "2026-11-30",
-   "room": "스튜디오",
-   "note": "사파리 공유 → 홈 화면에 추가"
-  },
-  {
    "title": "오클챌 12월 오픈 확인",
    "due": "2026-12-01",
    "room": "콘텐츠실",
@@ -835,18 +825,8 @@
    "room": "스튜디오",
    "note": "루트 메타태그 반영됨"
   }
- ],
- "footnote": "data.json만 갱신하면 이 화면이 그대로 따라옵니다. 매일 08시 브리핑에서 자동 반영."
+ ]
 };
-
-  var state = { data: null, roomId: null, offline: false };
-
-  var $ = function(id){ return document.getElementById(id); };
-  var esc = function(v){
-    return String(v == null ? "" : v)
-      .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
-      .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
-  };
 
   /* ---------- 날짜 ---------- */
   function kstToday(){
@@ -875,7 +855,7 @@
     var rooms = data.rooms || [];
 
     $("snapDate").textContent = data.snapshotLabel || mmdd(data.snapshot) || "";
-    $("brandSub").textContent = "푸른오피스 · " + rooms.length + "개 파트";
+    $("brandSub").textContent = "하건오피스 · " + rooms.length + "개 파트";
     $("stamp").classList.toggle("is-stale", !!state.offline);
 
     $("heroTitle").innerHTML = data.hero && data.hero.title ? data.hero.title : "";
