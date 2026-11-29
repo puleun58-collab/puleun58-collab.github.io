@@ -11,8 +11,10 @@ office/
   manifest.webmanifest    PWA 설정 (홈 화면 추가)
   assets/
     office-room.png       3D 아이소메트릭 남자 작업실 · 하치와레 캐릭터 (1200×1200 정사각, 방 전체가 잘리지 않게 크림 여백 확보)
-    office-room.webp      같은 이미지 경량본 (161KB, 우선 로드)
-    apple-touch-icon.png  180×180 (iOS 홈 화면 아이콘 · 하치와레 얼굴 클로즈업)
+    office-room.webp      같은 이미지 경량본 (137KB, 우선 로드)
+    apple-touch-icon.png  180×180 (iOS 홈 화면 아이콘 · 정통 하치와레 얼굴 클로즈업:
+                          양쪽 귀 모두 파란색, 이마 가운데 대칭 V자(8자) 하얀 가르마)
+    아이콘·방 이미지를 바꿀 때는 index.html·manifest.webmanifest 의 `?v=` 숫자도 함께 올립니다(현재 v=4).
     icon-192.png / icon-512.png
     icon-maskable-512.png  안드로이드 마스커블(원형 마스크 대응, 여백 넓은 버전)
 ```
