@@ -1,687 +1,692 @@
 {
-  "version": 1,
-  "owner": "하건님",
-  "snapshot": "2026-11-30",
-  "snapshotLabel": "11.30",
-  "updatedLabel": "06:35 기준",
-  "briefing": {
-    "date": "2026-11-29",
-    "label": "11.29",
-    "title": "11/29 08시 · 홈판 키워드 5선",
-    "note": "오늘(11/30) 08:00 브리핑 대기 중 — 직전 11/29 브리핑",
-    "items": [
-      {
-        "tag": "제도",
-        "title": "12월 달라지는 제도 총정리 (4시간 반차 바로 퇴근)",
-        "note": "12/10 근로기준법 개정 · 유류세 연장 · 12월 말 소멸 혜택"
-      },
-      {
-        "tag": "AI·테크",
-        "title": "내 PC에서 공짜로 쓰는 로컬 AI 'AI:GO 2.0'",
-        "note": "래블업 코워크 실행형 에이전트 · OS 샌드박스 보안"
-      },
-      {
-        "tag": "쇼핑",
-        "title": "네이버 '예약N예약' 연말 최대 50% 반값 기획전",
-        "note": "월·목 10시 선착순 쿠폰(최대 2만원) · 12/23까지"
-      },
-      {
-        "tag": "생활경제",
-        "title": "쿠팡·11번가 블프 마감 & 홈플러스 67개 점포 휴업",
-        "note": "11/29 밤 종료 특가 · 대체 마트(이마트·롯데마트) 정상영업"
-      },
-      {
-        "tag": "스포츠",
-        "title": "피겨 신지아 NHK 트로피 역전 우승 & 이강인 3호골",
-        "note": "4년 만의 한국 선수 우승 · 유영 동메달 · 이강인 엘체전 골"
-      }
-    ]
-  },
-  "hero": {
-    "title": "하건님, 오늘은 <mark>당첨자 발표 5건</mark>부터 확인해요",
-    "sub": "11/30 오늘 발표 — 체험단 4건 · 정책퀴즈 1건. 지도 위 핀을 누르면 그 자리의 파트가 바로 열려요."
-  },
-  "stats": [
-    {
-      "value": "5",
-      "label": "가동 파트",
-      "tone": "ok"
-    },
-    {
-      "value": "5",
-      "label": "오늘 발표",
-      "tone": "warn"
-    },
-    {
-      "value": "13",
-      "label": "이번 주 발표",
-      "tone": "muted"
-    }
-  ],
-  "rooms": [
-    {
-      "id": "content",
-      "emoji": "🖥️",
-      "name": "콘텐츠실",
-      "badge": "7,241뷰",
-      "zone": "모니터·책상",
-      "tagline": "네이버 클립 · 블로그 — 어제 5/5 발행 완료, 오늘 10시부터 다시 5회 라인",
-      "pin": {
-        "x": 50,
-        "y": 66
-      },
-      "alert": false,
-      "status": [
-        {
-          "text": "어제 5/5 발행 완료",
-          "tone": "ok"
-        },
-        {
-          "text": "팔로워 38",
-          "tone": "muted"
-        },
-        {
-          "text": "오클챌 12월 대기",
-          "tone": "warn"
-        }
-      ],
-      "sparkline": {
-        "title": "최근 5일 · 발행 클립 조회수",
-        "unit": "회",
-        "note": "그날 발행 편 조회수 합 · 확인된 편 기준(11/28~29 스튜디오 실측)",
-        "points": [
-          {
-            "day": "11.25",
-            "value": 437,
-            "sub": "4/5편",
-            "note": "4/5편 · 홈플러스 221"
-          },
-          {
-            "day": "11.26",
-            "value": 1517,
-            "sub": "3/5편",
-            "note": "3/5편 · 김도영 770"
-          },
-          {
-            "day": "11.27",
-            "value": 5151,
-            "sub": "5/5편",
-            "note": "5/5편 · 임찬규 3,170"
-          },
-          {
-            "day": "11.28",
-            "value": 59,
-            "sub": "3편",
-            "note": "삭제 2편 제외 · 박하나 48"
-          },
-          {
-            "day": "11.29",
-            "value": 246,
-            "sub": "4/5편",
-            "note": "4/5편 · 이강인 128"
-          }
-        ]
-      },
-      "metrics": [
-        {
-          "label": "클립 팔로워",
-          "value": "38",
-          "note": "콘텐츠 82편"
-        },
-        {
-          "label": "90일 목표",
-          "value": "300만 뷰",
-          "note": "도전 중"
-        },
-        {
-          "label": "21시 클립",
-          "value": "7.5초",
-          "note": "손흥민 · 태그 18개"
-        },
-        {
-          "label": "블로그 이웃",
-          "value": "168",
-          "note": "카테고리 4개 개편"
-        }
-      ],
-      "progress": [
-        {
-          "label": "클립 팔로워",
-          "value": 38,
-          "target": 1000,
-          "unit": "명",
-          "note": "광고 인센티브 요건 1,000명"
-        },
-        {
-          "label": "90일 유효 조회수",
-          "value": 7241,
-          "target": 3000000,
-          "unit": "회",
-          "goalLabel": "300만 뷰",
-          "note": "최근 7일 7,241회 · 90일 누적은 스튜디오에 없음"
-        }
-      ],
-      "tasks": [
-        {
-          "text": "10:00 · 12:00 · 16:00 클립 발행",
-          "state": "done"
-        },
-        {
-          "text": "18:30 실사영상 클립 발행",
-          "state": "done"
-        },
-        {
-          "text": "21:00 손흥민 클립 — 태그 18개 보강",
-          "state": "done"
-        },
-        {
-          "text": "오늘 10:00 첫 클립 — 5/5 라인 재가동",
-          "state": "todo"
-        },
-        {
-          "text": "오클챌 11월 종료 · 12월 미션 오픈 확인",
-          "state": "warn"
-        }
-      ],
-      "links": [
-        {
-          "label": "네이버 클립",
-          "note": "@dailyhg",
-          "url": "https://clip.naver.com/@dailyhg"
-        },
-        {
-          "label": "네이버 블로그",
-          "note": "dailyhg",
-          "url": "https://blog.naver.com/dailyhg"
-        },
-        {
-          "label": "21시 손흥민 클립",
-          "note": "11/29 · 7.5초",
-          "url": "https://naver.me/Ffsap9jc"
-        }
-      ]
-    },
-    {
-      "id": "revenue",
-      "emoji": "💰",
-      "name": "수익화실",
-      "badge": "대기8",
-      "zone": "트로피·금고 코너",
-      "tagline": "크몽 · Gumroad · 미리캔버스 — 판매중 1건 · 승인 대기 8건",
-      "pin": {
-        "x": 22,
-        "y": 85
-      },
-      "alert": true,
-      "status": [
-        {
-          "text": "크몽 판매중 1건",
-          "tone": "ok"
-        },
-        {
-          "text": "승인대기 8건",
-          "tone": "warn"
-        },
-        {
-          "text": "Gumroad $0",
-          "tone": "muted"
-        }
-      ],
-      "metrics": [
-        {
-          "label": "크몽 판매중",
-          "value": "1건",
-          "note": "#870614 · 39,000원"
-        },
-        {
-          "label": "크몽 승인대기",
-          "value": "8건",
-          "note": "5,000원 라인"
-        },
-        {
-          "label": "Gumroad 공개",
-          "value": "13종",
-          "note": "매출 $0"
-        },
-        {
-          "label": "미리캔버스",
-          "value": "20/20",
-          "note": "심사 대기"
-        }
-      ],
-      "progress": [
-        {
-          "label": "크몽 승인",
-          "value": 1,
-          "target": 9,
-          "unit": "건",
-          "note": "판매중 1 · 심사 대기 8 (#875888 기한 12/02)"
-        },
-        {
-          "label": "미리캔버스 심사",
-          "value": 20,
-          "target": 20,
-          "unit": "건",
-          "note": "동시 심사 상한 20 · 승인 0건"
-        },
-        {
-          "label": "Gumroad 첫 매출",
-          "value": 0,
-          "target": 1,
-          "unit": "건",
-          "note": "공개 13종 · X·Pinterest 유입 운영 중"
-        }
-      ],
-      "tasks": [
-        {
-          "text": "크몽 #870614 판매중 — 39,000원",
-          "state": "done"
-        },
-        {
-          "text": "5,000원 8건 심사 — #875888 최대 기한 12/02",
-          "state": "warn"
-        },
-        {
-          "text": "Gumroad 유입 운영 — X 50포스트 · Pinterest 42핀",
-          "state": "done"
-        },
-        {
-          "text": "미리캔버스 20건 결과 확인 후 교체 등록",
-          "state": "todo"
-        }
-      ],
-      "links": [
-        {
-          "label": "크몽",
-          "note": "@푸른오피스",
-          "url": "https://kmong.com/@%ED%91%B8%EB%A5%B8%EC%98%A4%ED%94%BC%EC%8A%A4"
-        },
-        {
-          "label": "Gumroad",
-          "note": "puleun.gumroad.com",
-          "url": "https://puleun.gumroad.com"
-        },
-        {
-          "label": "미리캔버스 디자인허브",
-          "note": "요소 등록",
-          "url": "https://designhub.miricanvas.com"
-        }
-      ]
-    },
-    {
-      "id": "benefit",
-      "emoji": "🎁",
-      "name": "영끌·체험실",
-      "badge": "발표4",
-      "zone": "선물상자·택배 코너",
-      "tagline": "네이버페이 · 체험단 — 오늘(11/30) 당첨자 발표 4건",
-      "pin": {
-        "x": 78,
-        "y": 85
-      },
-      "alert": false,
-      "status": [
-        {
-          "text": "오늘(11/30) 발표 4건",
-          "tone": "warn"
-        },
-        {
-          "text": "체험단 신청중 13건",
-          "tone": "muted"
-        },
-        {
-          "text": "네이버페이 20,457원",
-          "tone": "ok"
-        }
-      ],
-      "sparkline": {
-        "title": "최근 6일 · 네이버페이 당일 적립",
-        "unit": "원",
-        "note": "하루 적립 합계(오전+오후) · 잔액 변화와 월 누적 대조",
-        "points": [
-          {
-            "day": "11.24",
-            "value": 62,
-            "note": "+61 · +1"
-          },
-          {
-            "day": "11.25",
-            "value": 85,
-            "note": "+68 · +17"
-          },
-          {
-            "day": "11.26",
-            "value": 128,
-            "note": "+98 · +30 최고"
-          },
-          {
-            "day": "11.27",
-            "value": 91,
-            "note": "+74 · +17"
-          },
-          {
-            "day": "11.28",
-            "value": 78,
-            "note": "+67 · +11"
-          },
-          {
-            "day": "11.29",
-            "value": 50,
-            "note": "+31 · +19"
-          }
-        ]
-      },
-      "metrics": [
-        {
-          "label": "네이버페이 11월",
-          "value": "20,457원",
-          "note": "11/29 기준"
-        },
-        {
-          "label": "네이버페이 잔액",
-          "value": "19원",
-          "note": "다음 적립 대기"
-        },
-        {
-          "label": "무신사 적립금",
-          "value": "5,778원",
-          "note": "머니 6,450원"
-        },
-        {
-          "label": "체험단 신청중",
-          "value": "13건",
-          "note": "리뷰노트 대기"
-        }
-      ],
-      "progress": [
-        {
-          "label": "네이버페이 11월 적립",
-          "value": 20457,
-          "target": 30000,
-          "unit": "원",
-          "note": "월 목표는 3만원으로 잡음 · 11/29 누적"
-        },
-        {
-          "label": "오늘 체험단 발표 확인",
-          "value": 0,
-          "target": 4,
-          "unit": "건",
-          "note": "신비면옥 · 온결 · 빌라르 · 소븐"
-        }
-      ],
-      "tasks": [
-        {
-          "text": "11/30(오늘) 발표 — 신비면옥 갈비탕 · 온결 도시락통 · 빌라르 마사지기 · 소븐 룸스프레이",
-          "state": "warn"
-        },
-        {
-          "text": "12/01 발표 — 메디쏠라 저당식단 · 셀다움 미스트",
-          "state": "todo"
-        },
-        {
-          "text": "12/02 발표 — 캐스키드슨 어드벤트 캘린더",
-          "state": "todo"
-        },
-        {
-          "text": "12/03 발표 — 후르디아 텐션 마스크",
-          "state": "todo"
-        },
-        {
-          "text": "12/07 발표 — 후니부처스 한우(18만) · 과일나라",
-          "state": "todo"
-        }
-      ],
-      "links": [
-        {
-          "label": "네이버페이",
-          "note": "포인트 적립",
-          "url": "https://pay.naver.com"
-        },
-        {
-          "label": "무신사",
-          "note": "적립금·머니",
-          "url": "https://www.musinsa.com"
-        },
-        {
-          "label": "리뷰노트",
-          "note": "체험단",
-          "url": "https://www.reviewnote.co.kr"
-        },
-        {
-          "label": "레뷰",
-          "note": "체험단",
-          "url": "https://www.revu.net"
-        }
-      ]
-    },
-    {
-      "id": "entry",
-      "emoji": "🎯",
-      "name": "응모실",
-      "badge": "발표1",
-      "zone": "다트·보드 코너",
-      "tagline": "공모전 · 경품 전수 접수 — 11/30~12/03 발표 5건",
-      "pin": {
-        "x": 79,
-        "y": 11
-      },
-      "alert": false,
-      "status": [
-        {
-          "text": "11/30~12/03 발표 5건",
-          "tone": "warn"
-        },
-        {
-          "text": "09:00 루틴 대기",
-          "tone": "muted"
-        },
-        {
-          "text": "소통24 34건",
-          "tone": "ok"
-        }
-      ],
-      "metrics": [
-        {
-          "label": "매일 접수",
-          "value": "09:00",
-          "note": "공모전·경품 전수"
-        },
-        {
-          "label": "소통24 참여",
-          "value": "34건",
-          "note": "국민심사·이벤트"
-        },
-        {
-          "label": "핫딜헌터 전체",
-          "value": "641건",
-          "note": "무료응모 모음"
-        },
-        {
-          "label": "direct 모니터링",
-          "value": "125건",
-          "note": "가입 없이 응모"
-        }
-      ],
-      "tasks": [
-        {
-          "text": "11/30(오늘) 발표 — 전남 북구 제42회 정책퀴즈 (5천원·30명)",
-          "state": "warn"
-        },
-        {
-          "text": "12/01 발표 — 식약처 직구 퀴즈 (2만원·50명) · 한전 전력퀴즈 (커피·100명)",
-          "state": "todo"
-        },
-        {
-          "text": "12/02 발표 — 서평원 2차 사용성 평가 (투썸·50명)",
-          "state": "todo"
-        },
-        {
-          "text": "12/03 발표 — 소통24 모두의 광장 개편 이벤트 (개별 문자)",
-          "state": "todo"
-        },
-        {
-          "text": "12/10 · 12/11 · 12/16 · 12/18 발표 — 식약처 영양 · 도로교통 · 행안부 · 공공기관 인지도",
-          "state": "todo"
-        }
-      ],
-      "links": [
-        {
-          "label": "소통24",
-          "note": "modu.go.kr",
-          "url": "https://modu.go.kr"
-        }
-      ]
-    },
-    {
-      "id": "studio",
-      "emoji": "🛠️",
-      "name": "스튜디오",
-      "badge": "정상",
-      "zone": "노트북·미니서버",
-      "tagline": "계산기 3종 · 루트 허브 · GitHub 8개 리포",
-      "pin": {
-        "x": 23,
-        "y": 11
-      },
-      "alert": false,
-      "status": [
-        {
-          "text": "사이트 3개 가동",
-          "tone": "ok"
-        },
-        {
-          "text": "리포 8개",
-          "tone": "muted"
-        },
-        {
-          "text": "Pages 운영 중",
-          "tone": "ok"
-        }
-      ],
-      "metrics": [
-        {
-          "label": "공개 사이트",
-          "value": "3개",
-          "note": "계산기 2 · 허브 1"
-        },
-        {
-          "label": "GitHub 리포",
-          "value": "8개",
-          "note": "@puleun58-collab"
-        },
-        {
-          "label": "Pages 상태",
-          "value": "정상",
-          "note": "3개 사이트 운영"
-        },
-        {
-          "label": "이 대시보드",
-          "value": "HG Office",
-          "note": "발표일 반영"
-        }
-      ],
-      "tasks": [
-        {
-          "text": "work-calc-kr 운영 중",
-          "state": "done"
-        },
-        {
-          "text": "solo-ops-tools 운영 중",
-          "state": "done"
-        },
-        {
-          "text": "루트 허브에 HG Office 카드 추가",
-          "state": "done"
-        }
-      ],
-      "links": [
-        {
-          "label": "work-calc-kr",
-          "note": "직장인 3종 계산기",
-          "url": "https://puleun58-collab.github.io/work-calc-kr/"
-        },
-        {
-          "label": "solo-ops-tools",
-          "note": "SoloOps 계산기",
-          "url": "https://puleun58-collab.github.io/solo-ops-tools/"
-        },
-        {
-          "label": "루트 허브",
-          "note": "puleun58-collab.github.io",
-          "url": "https://puleun58-collab.github.io/"
-        },
-        {
-          "label": "GitHub",
-          "note": "@puleun58-collab",
-          "url": "https://github.com/puleun58-collab"
-        }
-      ]
-    }
-  ],
-  "deadlines": [
-    {
-      "title": "오늘 발표 · 체험단 4건",
-      "due": "2026-11-30",
-      "dueDate": "2026-11-30",
-      "roomId": "benefit",
-      "room": "영끌·체험실",
-      "note": "신비면옥·온결·빌라르·소븐"
-    },
-    {
-      "title": "오늘 발표 · 북구 제42회 정책퀴즈",
-      "due": "2026-11-30",
-      "dueDate": "2026-11-30",
-      "roomId": "entry",
-      "room": "응모실",
-      "note": "5천원 · 30명"
-    },
-    {
-      "title": "12/01~02 발표 · 식약처·한전·서평원",
-      "due": "2026-12-01",
-      "dueDate": "2026-12-01",
-      "roomId": "entry",
-      "room": "응모실",
-      "note": "퀴즈 2건 · 사용성 평가 1건"
-    },
-    {
-      "title": "발표 · 메디쏠라·캐스키드슨",
-      "due": "2026-12-01",
-      "dueDate": "2026-12-01",
-      "roomId": "benefit",
-      "room": "영끌·체험실",
-      "note": "12/01 메디쏠라 · 12/02 캐스키드슨"
-    },
-    {
-      "title": "오클챌 12월 미션 오픈 확인",
-      "due": "2026-12-01",
-      "dueDate": "2026-12-01",
-      "roomId": "content",
-      "room": "콘텐츠실",
-      "note": "11월 미션 11/28 종료"
-    },
-    {
-      "title": "크몽 #875888 심사 기한",
-      "due": "2026-12-02",
-      "dueDate": "2026-12-02",
-      "roomId": "revenue",
-      "room": "수익화실",
-      "note": "영업일 7일 최대 · 8건 대기"
-    },
-    {
-      "title": "4시간 반차 조기퇴근 시행",
-      "due": "2026-12-10",
-      "dueDate": "2026-12-10",
-      "roomId": "content",
-      "room": "콘텐츠실",
-      "note": "30분 조기 퇴근 · 계산기 연결"
-    },
-    {
-      "title": "크몽 첫 판매 지원금 마감",
-      "due": "2026-12-23",
-      "dueDate": "2026-12-23",
-      "roomId": "revenue",
-      "room": "수익화실",
-      "note": "최대 2.5만원 · 11/29 기준 24일"
-    }
+ "version": 1,
+ "owner": "하건님",
+ "snapshot": "2026-11-30",
+ "snapshotLabel": "11.30",
+ "updatedLabel": "06:35 기준",
+ "briefing": {
+  "date": "2026-11-29",
+  "label": "11.29",
+  "title": "11/29 08시 · 홈판 키워드 5선",
+  "note": "오늘(11/30) 08:00 브리핑 대기 중 — 직전 11/29 브리핑",
+  "items": [
+   {
+    "tag": "제도",
+    "title": "12월 달라지는 제도 총정리 (4시간 반차 바로 퇴근)",
+    "note": "12/10 근로기준법 개정 · 유류세 연장 · 12월 말 소멸 혜택"
+   },
+   {
+    "tag": "AI·테크",
+    "title": "내 PC에서 공짜로 쓰는 로컬 AI 'AI:GO 2.0'",
+    "note": "래블업 코워크 실행형 에이전트 · OS 샌드박스 보안"
+   },
+   {
+    "tag": "쇼핑",
+    "title": "네이버 '예약N예약' 연말 최대 50% 반값 기획전",
+    "note": "월·목 10시 선착순 쿠폰(최대 2만원) · 12/23까지"
+   },
+   {
+    "tag": "생활경제",
+    "title": "쿠팡·11번가 블프 마감 & 홈플러스 67개 점포 휴업",
+    "note": "11/29 밤 종료 특가 · 대체 마트(이마트·롯데마트) 정상영업"
+   },
+   {
+    "tag": "스포츠",
+    "title": "피겨 신지아 NHK 트로피 역전 우승 & 이강인 3호골",
+    "note": "4년 만의 한국 선수 우승 · 유영 동메달 · 이강인 엘체전 골"
+   }
   ]
+ },
+ "hero": {
+  "title": "하건님, 오늘은 <mark>당첨자 발표 5건</mark>부터 확인해요",
+  "sub": "11/30 오늘 발표 — 체험단 4건 · 정책퀴즈 1건. 지도 위 핀을 누르면 그 자리의 파트가 바로 열려요."
+ },
+ "stats": [
+  {
+   "value": "5",
+   "label": "가동 파트",
+   "tone": "ok"
+  },
+  {
+   "value": "5",
+   "label": "오늘 발표",
+   "tone": "warn"
+  },
+  {
+   "value": "13",
+   "label": "이번 주 발표",
+   "tone": "muted"
+  }
+ ],
+ "rooms": [
+  {
+   "id": "content",
+   "emoji": "🖥️",
+   "name": "콘텐츠실",
+   "badge": "7,241뷰",
+   "zone": "모니터·책상",
+   "tagline": "네이버 클립 · 블로그 — 어제 5/5 발행 완료, 오늘 10시부터 다시 5회 라인",
+   "pin": {
+    "x": 50,
+    "y": 66
+   },
+   "alert": false,
+   "status": [
+    {
+     "text": "어제 5/5 발행 완료",
+     "tone": "ok"
+    },
+    {
+     "text": "팔로워 38",
+     "tone": "muted"
+    },
+    {
+     "text": "오클챌 12월 대기",
+     "tone": "warn"
+    }
+   ],
+   "sparkline": {
+    "title": "최근 5일 · 발행 클립 조회수",
+    "unit": "회",
+    "note": "그날 발행 편 조회수 합 · 확인된 편 기준(11/28~29 스튜디오 실측)",
+    "points": [
+     {
+      "day": "11.25",
+      "value": 437,
+      "sub": "4/5편",
+      "note": "4/5편 · 홈플러스 221"
+     },
+     {
+      "day": "11.26",
+      "value": 1517,
+      "sub": "3/5편",
+      "note": "3/5편 · 김도영 770"
+     },
+     {
+      "day": "11.27",
+      "value": 5151,
+      "sub": "5/5편",
+      "note": "5/5편 · 임찬규 3,170"
+     },
+     {
+      "day": "11.28",
+      "value": 59,
+      "sub": "3편",
+      "note": "삭제 2편 제외 · 박하나 48"
+     },
+     {
+      "day": "11.29",
+      "value": 246,
+      "sub": "4/5편",
+      "note": "4/5편 · 이강인 128"
+     }
+    ]
+   },
+   "metrics": [
+    {
+     "label": "클립 팔로워",
+     "value": "38",
+     "note": "콘텐츠 82편"
+    },
+    {
+     "label": "90일 목표",
+     "value": "300만 뷰",
+     "note": "도전 중"
+    },
+    {
+     "label": "21시 클립",
+     "value": "7.5초",
+     "note": "손흥민 · 태그 18개"
+    },
+    {
+     "label": "블로그 이웃",
+     "value": "168",
+     "note": "카테고리 4개 개편"
+    }
+   ],
+   "progress": [
+    {
+     "label": "클립 팔로워",
+     "value": 38,
+     "target": 1000,
+     "unit": "명",
+     "note": "광고 인센티브 요건 1,000명"
+    },
+    {
+     "label": "90일 유효 조회수",
+     "value": 7241,
+     "target": 3000000,
+     "unit": "회",
+     "goalLabel": "300만 뷰",
+     "note": "최근 7일 7,241회 · 90일 누적은 스튜디오에 없음"
+    }
+   ],
+   "tasks": [
+    {
+     "text": "10:00 · 12:00 · 16:00 클립 발행",
+     "state": "done"
+    },
+    {
+     "text": "18:30 실사영상 클립 발행",
+     "state": "done"
+    },
+    {
+     "text": "21:00 손흥민 클립 — 태그 18개 보강",
+     "state": "done"
+    },
+    {
+     "text": "오늘 10:00 첫 클립 — 5/5 라인 재가동",
+     "state": "todo"
+    },
+    {
+     "text": "오클챌 11월 종료 · 12월 미션 오픈 확인",
+     "state": "warn"
+    }
+   ],
+   "links": [
+    {
+     "label": "네이버 클립",
+     "note": "@dailyhg",
+     "url": "https://clip.naver.com/@dailyhg"
+    },
+    {
+     "label": "네이버 블로그",
+     "note": "dailyhg",
+     "url": "https://blog.naver.com/dailyhg"
+    },
+    {
+     "label": "21시 손흥민 클립",
+     "note": "11/29 · 7.5초",
+     "url": "https://naver.me/Ffsap9jc"
+    }
+   ]
+  },
+  {
+   "id": "revenue",
+   "emoji": "💰",
+   "name": "수익화실",
+   "badge": "대기8",
+   "zone": "트로피·금고 코너",
+   "tagline": "크몽 · Gumroad · 미리캔버스 — 판매중 1건 · 승인 대기 8건",
+   "pin": {
+    "x": 22,
+    "y": 85
+   },
+   "alert": true,
+   "status": [
+    {
+     "text": "크몽 판매중 1건",
+     "tone": "ok"
+    },
+    {
+     "text": "승인대기 8건",
+     "tone": "warn"
+    },
+    {
+     "text": "Gumroad $0",
+     "tone": "muted"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "크몽 판매중",
+     "value": "1건",
+     "note": "#870614 · 39,000원"
+    },
+    {
+     "label": "크몽 승인대기",
+     "value": "8건",
+     "note": "5,000원 라인"
+    },
+    {
+     "label": "Gumroad 공개",
+     "value": "13종",
+     "note": "매출 $0"
+    },
+    {
+     "label": "미리캔버스",
+     "value": "20/20",
+     "note": "심사 대기"
+    }
+   ],
+   "progress": [
+    {
+     "label": "크몽 승인",
+     "value": 1,
+     "target": 9,
+     "unit": "건",
+     "note": "판매중 1 · 심사 대기 8 (#875888 기한 12/02)"
+    },
+    {
+     "label": "미리캔버스 심사",
+     "value": 20,
+     "target": 20,
+     "unit": "건",
+     "note": "동시 심사 상한 20 · 승인 0건"
+    },
+    {
+     "label": "Gumroad 첫 매출",
+     "value": 0,
+     "target": 1,
+     "unit": "건",
+     "note": "공개 13종 · X·Pinterest 유입 운영 중"
+    }
+   ],
+   "tasks": [
+    {
+     "text": "크몽 #870614 판매중 — 39,000원",
+     "state": "done"
+    },
+    {
+     "text": "5,000원 8건 심사 — #875888 최대 기한 12/02",
+     "state": "warn"
+    },
+    {
+     "text": "Gumroad 유입 운영 — X 50포스트 · Pinterest 42핀",
+     "state": "done"
+    },
+    {
+     "text": "미리캔버스 20건 결과 확인 후 교체 등록",
+     "state": "todo"
+    }
+   ],
+   "links": [
+    {
+     "label": "크몽",
+     "note": "@푸른오피스",
+     "url": "https://kmong.com/@%ED%91%B8%EB%A5%B8%EC%98%A4%ED%94%BC%EC%8A%A4"
+    },
+    {
+     "label": "Gumroad",
+     "note": "puleun.gumroad.com",
+     "url": "https://puleun.gumroad.com"
+    },
+    {
+     "label": "미리캔버스 디자인허브",
+     "note": "요소 등록",
+     "url": "https://designhub.miricanvas.com"
+    }
+   ]
+  },
+  {
+   "id": "benefit",
+   "emoji": "🎁",
+   "name": "영끌·체험실",
+   "badge": "발표4",
+   "zone": "선물상자·택배 코너",
+   "tagline": "네이버페이 · 체험단 — 오늘(11/30) 당첨자 발표 4건",
+   "pin": {
+    "x": 78,
+    "y": 85
+   },
+   "alert": false,
+   "status": [
+    {
+     "text": "오늘(11/30) 발표 4건",
+     "tone": "warn"
+    },
+    {
+     "text": "체험단 신청중 13건",
+     "tone": "muted"
+    },
+    {
+     "text": "네이버페이 20,522원",
+     "tone": "ok"
+    }
+   ],
+   "sparkline": {
+    "title": "최근 7일 · 네이버페이 당일 적립",
+    "unit": "원",
+    "note": "하루 적립 합계(오전+오후) · 잔액 변화와 월 누적 대조",
+    "points": [
+     {
+      "day": "11.24",
+      "value": 62,
+      "note": "+61 · +1"
+     },
+     {
+      "day": "11.25",
+      "value": 85,
+      "note": "+68 · +17"
+     },
+     {
+      "day": "11.26",
+      "value": 128,
+      "note": "+98 · +30 최고"
+     },
+     {
+      "day": "11.27",
+      "value": 91,
+      "note": "+74 · +17"
+     },
+     {
+      "day": "11.28",
+      "value": 78,
+      "note": "+67 · +11"
+     },
+     {
+      "day": "11.29",
+      "value": 50,
+      "note": "+31 · +19"
+     },
+     {
+      "day": "11.30",
+      "value": 65,
+      "note": "+65 (오전 회차)"
+     }
+    ]
+   },
+   "metrics": [
+    {
+     "label": "네이버페이 11월",
+     "value": "20,522원",
+     "note": "11/30 오전 기준"
+    },
+    {
+     "label": "네이버페이 잔액",
+     "value": "84원",
+     "note": "오후 회차 대기"
+    },
+    {
+     "label": "무신사 적립금",
+     "value": "5,778원",
+     "note": "머니 6,450원"
+    },
+    {
+     "label": "체험단 신청중",
+     "value": "13건",
+     "note": "리뷰노트 대기"
+    }
+   ],
+   "progress": [
+    {
+     "label": "네이버페이 11월 적립",
+     "value": 20522,
+     "target": 30000,
+     "unit": "원",
+     "note": "월 목표는 3만원으로 잡음 · 11/30 오전 누적"
+    },
+    {
+     "label": "오늘 체험단 발표 확인",
+     "value": 0,
+     "target": 4,
+     "unit": "건",
+     "note": "신비면옥 · 온결 · 빌라르 · 소븐"
+    }
+   ],
+   "tasks": [
+    {
+     "text": "11/30(오늘) 발표 — 신비면옥 갈비탕 · 온결 도시락통 · 빌라르 마사지기 · 소븐 룸스프레이",
+     "state": "warn"
+    },
+    {
+     "text": "12/01 발표 — 메디쏠라 저당식단 · 셀다움 미스트",
+     "state": "todo"
+    },
+    {
+     "text": "12/02 발표 — 캐스키드슨 어드벤트 캘린더",
+     "state": "todo"
+    },
+    {
+     "text": "12/03 발표 — 후르디아 텐션 마스크",
+     "state": "todo"
+    },
+    {
+     "text": "12/07 발표 — 후니부처스 한우(18만) · 과일나라",
+     "state": "todo"
+    }
+   ],
+   "links": [
+    {
+     "label": "네이버페이",
+     "note": "포인트 적립",
+     "url": "https://pay.naver.com"
+    },
+    {
+     "label": "무신사",
+     "note": "적립금·머니",
+     "url": "https://www.musinsa.com"
+    },
+    {
+     "label": "리뷰노트",
+     "note": "체험단",
+     "url": "https://www.reviewnote.co.kr"
+    },
+    {
+     "label": "레뷰",
+     "note": "체험단",
+     "url": "https://www.revu.net"
+    }
+   ]
+  },
+  {
+   "id": "entry",
+   "emoji": "🎯",
+   "name": "응모실",
+   "badge": "발표1",
+   "zone": "다트·보드 코너",
+   "tagline": "공모전 · 경품 전수 접수 — 11/30~12/03 발표 5건",
+   "pin": {
+    "x": 79,
+    "y": 11
+   },
+   "alert": false,
+   "status": [
+    {
+     "text": "11/30~12/03 발표 5건",
+     "tone": "warn"
+    },
+    {
+     "text": "09:00 루틴 대기",
+     "tone": "muted"
+    },
+    {
+     "text": "소통24 34건",
+     "tone": "ok"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "매일 접수",
+     "value": "09:00",
+     "note": "공모전·경품 전수"
+    },
+    {
+     "label": "소통24 참여",
+     "value": "34건",
+     "note": "국민심사·이벤트"
+    },
+    {
+     "label": "핫딜헌터 전체",
+     "value": "641건",
+     "note": "무료응모 모음"
+    },
+    {
+     "label": "direct 모니터링",
+     "value": "125건",
+     "note": "가입 없이 응모"
+    }
+   ],
+   "tasks": [
+    {
+     "text": "11/30(오늘) 발표 — 전남 북구 제42회 정책퀴즈 (5천원·30명)",
+     "state": "warn"
+    },
+    {
+     "text": "12/01 발표 — 식약처 직구 퀴즈 (2만원·50명) · 한전 전력퀴즈 (커피·100명)",
+     "state": "todo"
+    },
+    {
+     "text": "12/02 발표 — 서평원 2차 사용성 평가 (투썸·50명)",
+     "state": "todo"
+    },
+    {
+     "text": "12/03 발표 — 소통24 모두의 광장 개편 이벤트 (개별 문자)",
+     "state": "todo"
+    },
+    {
+     "text": "12/10 · 12/11 · 12/16 · 12/18 발표 — 식약처 영양 · 도로교통 · 행안부 · 공공기관 인지도",
+     "state": "todo"
+    }
+   ],
+   "links": [
+    {
+     "label": "소통24",
+     "note": "modu.go.kr",
+     "url": "https://modu.go.kr"
+    }
+   ]
+  },
+  {
+   "id": "studio",
+   "emoji": "🛠️",
+   "name": "스튜디오",
+   "badge": "정상",
+   "zone": "노트북·미니서버",
+   "tagline": "계산기 3종 · 루트 허브 · GitHub 8개 리포",
+   "pin": {
+    "x": 23,
+    "y": 11
+   },
+   "alert": false,
+   "status": [
+    {
+     "text": "사이트 3개 가동",
+     "tone": "ok"
+    },
+    {
+     "text": "리포 8개",
+     "tone": "muted"
+    },
+    {
+     "text": "Pages 운영 중",
+     "tone": "ok"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "공개 사이트",
+     "value": "3개",
+     "note": "계산기 2 · 허브 1"
+    },
+    {
+     "label": "GitHub 리포",
+     "value": "8개",
+     "note": "@puleun58-collab"
+    },
+    {
+     "label": "Pages 상태",
+     "value": "정상",
+     "note": "3개 사이트 운영"
+    },
+    {
+     "label": "이 대시보드",
+     "value": "HG Office",
+     "note": "발표일 반영"
+    }
+   ],
+   "tasks": [
+    {
+     "text": "work-calc-kr 운영 중",
+     "state": "done"
+    },
+    {
+     "text": "solo-ops-tools 운영 중",
+     "state": "done"
+    },
+    {
+     "text": "루트 허브에 HG Office 카드 추가",
+     "state": "done"
+    }
+   ],
+   "links": [
+    {
+     "label": "work-calc-kr",
+     "note": "직장인 3종 계산기",
+     "url": "https://puleun58-collab.github.io/work-calc-kr/"
+    },
+    {
+     "label": "solo-ops-tools",
+     "note": "SoloOps 계산기",
+     "url": "https://puleun58-collab.github.io/solo-ops-tools/"
+    },
+    {
+     "label": "루트 허브",
+     "note": "puleun58-collab.github.io",
+     "url": "https://puleun58-collab.github.io/"
+    },
+    {
+     "label": "GitHub",
+     "note": "@puleun58-collab",
+     "url": "https://github.com/puleun58-collab"
+    }
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "title": "오늘 발표 · 체험단 4건",
+   "due": "2026-11-30",
+   "dueDate": "2026-11-30",
+   "roomId": "benefit",
+   "room": "영끌·체험실",
+   "note": "신비면옥·온결·빌라르·소븐"
+  },
+  {
+   "title": "오늘 발표 · 북구 제42회 정책퀴즈",
+   "due": "2026-11-30",
+   "dueDate": "2026-11-30",
+   "roomId": "entry",
+   "room": "응모실",
+   "note": "5천원 · 30명"
+  },
+  {
+   "title": "12/01~02 발표 · 식약처·한전·서평원",
+   "due": "2026-12-01",
+   "dueDate": "2026-12-01",
+   "roomId": "entry",
+   "room": "응모실",
+   "note": "퀴즈 2건 · 사용성 평가 1건"
+  },
+  {
+   "title": "발표 · 메디쏠라·캐스키드슨",
+   "due": "2026-12-01",
+   "dueDate": "2026-12-01",
+   "roomId": "benefit",
+   "room": "영끌·체험실",
+   "note": "12/01 메디쏠라 · 12/02 캐스키드슨"
+  },
+  {
+   "title": "오클챌 12월 미션 오픈 확인",
+   "due": "2026-12-01",
+   "dueDate": "2026-12-01",
+   "roomId": "content",
+   "room": "콘텐츠실",
+   "note": "11월 미션 11/28 종료"
+  },
+  {
+   "title": "크몽 #875888 심사 기한",
+   "due": "2026-12-02",
+   "dueDate": "2026-12-02",
+   "roomId": "revenue",
+   "room": "수익화실",
+   "note": "영업일 7일 최대 · 8건 대기"
+  },
+  {
+   "title": "4시간 반차 조기퇴근 시행",
+   "due": "2026-12-10",
+   "dueDate": "2026-12-10",
+   "roomId": "content",
+   "room": "콘텐츠실",
+   "note": "30분 조기 퇴근 · 계산기 연결"
+  },
+  {
+   "title": "크몽 첫 판매 지원금 마감",
+   "due": "2026-12-23",
+   "dueDate": "2026-12-23",
+   "roomId": "revenue",
+   "room": "수익화실",
+   "note": "최대 2.5만원 · 11/29 기준 24일"
+  }
+ ]
 }
