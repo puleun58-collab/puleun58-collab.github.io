@@ -1042,7 +1042,10 @@
   function fmtNum(n){
     var v = Number(n);
     if(!isFinite(v)) return String(n == null ? "" : n);
-    return v.toLocaleString("ko-KR");
+    var neg = v < 0;
+    v = Math.abs(Math.round(v));
+    var s = String(v).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return (neg ? "-" : "") + s;
   }
 
   /* ---------- 렌더 ---------- */
@@ -1217,8 +1220,9 @@
   function bindClicks(){
     Array.prototype.forEach.call(document.querySelectorAll("[data-room]"), function(el){
       el.addEventListener("click", function(){
-        var id = el.getAttribute("data-room") || null;
-        selectRoom(id);
+        var raw = el.getAttribute("data-room");
+        if(raw === "" && state.filter === "focus") setFilter("all");
+        selectRoom(raw || null);
       });
     });
   }
@@ -1226,7 +1230,7 @@
   function setActive(){
     Array.prototype.forEach.call($("tabs").querySelectorAll(".tab"), function(t){
       var id = t.getAttribute("data-room") || null;
-      var on = (id === state.roomId);
+      var on = (id === state.roomId) && !(state.filter === "focus" && !state.roomId);
       t.setAttribute("aria-selected", on ? "true" : "false");
       if(on){
         var bar = $("tabs");
