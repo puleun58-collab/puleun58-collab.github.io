@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "owner": "하건님",
+  "snapshot": "2026-11-29",
+  "snapshotLabel": "11.29",
+  "updatedLabel": "19:58 기준",
+  "hero": {
+    "title": "하건님, 오늘 챙길 <mark>5개 파트</mark>가 준비돼 있어요",
+    "sub": "지도 위 핀을 누르면 그 자리의 파트가 바로 열려요."
+  },
+  "stats": [
+    { "value": "5", "label": "가동 파트", "tone": "ok" },
+    { "value": "2", "label": "마감 임박", "tone": "warn" },
+    { "value": "8", "label": "오늘 신규 신청", "tone": "ok" }
+  ],
+  "rooms": [
+    {
+      "id": "content",
+      "emoji": "🖥️",
+      "name": "콘텐츠실",
+      "zone": "모니터·책상",
+      "tagline": "네이버 클립 · 블로그 · 오클챌 — 하루 5회 발행 라인",
+      "pin": { "x": 25, "y": 52, "label": "top" },
+      "alert": false,
+      "status": [
+        { "text": "클립 4/5 발행", "tone": "ok" },
+        { "text": "오늘 241뷰", "tone": "muted" },
+        { "text": "18:30 예약 대기", "tone": "warn" }
+      ],
+      "metrics": [
+        { "label": "클립 팔로워", "value": "38", "note": "콘텐츠 81편" },
+        { "label": "90일 목표", "value": "300만 뷰", "note": "도전 중" },
+        { "label": "오늘 조회", "value": "241", "note": "9 · 128 · 104" },
+        { "label": "블로그 이웃", "value": "168", "note": "카테고리 4개 개편" }
+      ],
+      "tasks": [
+        { "text": "10:00 반차 클립 — 9뷰", "state": "done" },
+        { "text": "12:00 이강인 클립 — 128뷰", "state": "done" },
+        { "text": "16:00 곽시양 클립 — 104뷰", "state": "done" },
+        { "text": "18:30 실사동영상 전기장판 발행", "state": "todo" },
+        { "text": "오클챌 4주차 완주 · 12월 오픈 대기", "state": "warn" }
+      ],
+      "links": [
+        { "label": "네이버 클립", "note": "@dailyhg", "url": "https://clip.naver.com/@dailyhg" },
+        { "label": "네이버 블로그", "note": "dailyhg", "url": "https://blog.naver.com/dailyhg" },
+        { "label": "18:30 클립 링크", "note": "전기장판", "url": "https://naver.me/5re06qMA" }
+      ]
+    },
+    {
+      "id": "revenue",
+      "emoji": "💰",
+      "name": "수익화실",
+      "zone": "차트·금고 코너",
+      "tagline": "크몽 · Gumroad · 미리캔버스 — 승인 대기 9건 라인",
+      "pin": { "x": 55, "y": 24, "label": "top" },
+      "alert": true,
+      "status": [
+        { "text": "크몽 판매중 1건", "tone": "ok" },
+        { "text": "승인대기 8건", "tone": "warn" },
+        { "text": "Gumroad $0", "tone": "muted" }
+      ],
+      "metrics": [
+        { "label": "크몽 판매중", "value": "1건", "note": "#870614 · 39,000원" },
+        { "label": "크몽 승인대기", "value": "8건", "note": "5,000원 라인" },
+        { "label": "Gumroad 공개", "value": "13종", "note": "매출 $0" },
+        { "label": "미리캔버스", "value": "20/20", "note": "심사 대기" }
+      ],
+      "tasks": [
+        { "text": "크몽 #870614 판매중 — 39,000원", "state": "done" },
+        { "text": "5,000원 라인 8건 심사 — 12/02 기한", "state": "warn" },
+        { "text": "Gumroad 유입 운영 — X 50포스트 · Pinterest 42핀", "state": "done" },
+        { "text": "미리캔버스 20건 결과 확인 후 교체 등록", "state": "todo" }
+      ],
+      "links": [
+        { "label": "크몽", "note": "@푸른오피스", "url": "https://kmong.com/@%ED%91%B8%EB%A5%B8%EC%98%A4%ED%94%BC%EC%8A%A4" },
+        { "label": "Gumroad", "note": "puleun.gumroad.com", "url": "https://puleun.gumroad.com" },
+        { "label": "미리캔버스 디자인허브", "note": "요소 등록", "url": "https://designhub.miricanvas.com" }
+      ]
+    },
+    {
+      "id": "benefit",
+      "emoji": "🎁",
+      "name": "영끌·체험실",
+      "zone": "선물상자·택배 코너",
+      "tagline": "네이버페이 · 무신사 · 체험단 — 오늘 8건 신청",
+      "pin": { "x": 78, "y": 50, "label": "left" },
+      "alert": false,
+      "status": [
+        { "text": "오늘 +50원", "tone": "ok" },
+        { "text": "체험단 8건 신청", "tone": "ok" },
+        { "text": "잔액 19원", "tone": "muted" }
+      ],
+      "metrics": [
+        { "label": "네이버페이 11월", "value": "20,457원", "note": "오늘 +50원" },
+        { "label": "네이버페이 잔액", "value": "19원", "note": "다음 적립 대기" },
+        { "label": "무신사 적립금", "value": "5,778원", "note": "머니 6,450원" },
+        { "label": "오늘 체험단", "value": "8건", "note": "리뷰노트 3 · 레뷰 5" }
+      ],
+      "tasks": [
+        { "text": "네이버페이 오늘 적립 +50원", "state": "done" },
+        { "text": "리뷰노트 3건 신청", "state": "done" },
+        { "text": "레뷰 5건 신청", "state": "done" },
+        { "text": "쓱닷컴 체험 진행 중", "state": "todo" }
+      ],
+      "links": [
+        { "label": "네이버페이", "note": "포인트 적립", "url": "https://pay.naver.com" },
+        { "label": "무신사", "note": "적립금·머니", "url": "https://www.musinsa.com" },
+        { "label": "리뷰노트", "note": "체험단", "url": "https://www.reviewnote.co.kr" },
+        { "label": "레뷰", "note": "체험단", "url": "https://www.revu.net" }
+      ]
+    },
+    {
+      "id": "entry",
+      "emoji": "🎯",
+      "name": "응모실",
+      "zone": "다트·보드 코너",
+      "tagline": "공모전 · 경품 전수 접수 — 매일 09:00 루틴",
+      "pin": { "x": 83, "y": 22, "label": "left" },
+      "alert": false,
+      "status": [
+        { "text": "09:00 접수 완료", "tone": "ok" },
+        { "text": "소통24 34건", "tone": "muted" },
+        { "text": "direct 125건", "tone": "warn" }
+      ],
+      "metrics": [
+        { "label": "매일 접수", "value": "09:00", "note": "공모전·경품 전수" },
+        { "label": "소통24 참여", "value": "34건", "note": "국민심사·이벤트" },
+        { "label": "핫딜헌터 전체", "value": "641건", "note": "무료응모 모음" },
+        { "label": "direct 모니터링", "value": "125건", "note": "가입 없이 응모" }
+      ],
+      "tasks": [
+        { "text": "09:00 공모전·경품 전수 접수", "state": "done" },
+        { "text": "소통24 34건 참여 유지", "state": "done" },
+        { "text": "핫딜헌터 direct 125건 마감순 소진", "state": "todo" },
+        { "text": "당첨·발표 확인", "state": "todo" }
+      ],
+      "links": [
+        { "label": "소통24", "note": "modu.go.kr", "url": "https://modu.go.kr" }
+      ]
+    },
+    {
+      "id": "studio",
+      "emoji": "🛠️",
+      "name": "스튜디오",
+      "zone": "노트북·미니서버",
+      "tagline": "계산기 3종 · 루트 허브 · GitHub 8개 리포",
+      "pin": { "x": 66, "y": 74, "label": "right" },
+      "alert": false,
+      "status": [
+        { "text": "사이트 3개 가동", "tone": "ok" },
+        { "text": "리포 8개", "tone": "muted" },
+        { "text": "fsc-Forecast Q4 대기", "tone": "warn" }
+      ],
+      "metrics": [
+        { "label": "공개 사이트", "value": "3개", "note": "계산기 2 · 허브 1" },
+        { "label": "GitHub 리포", "value": "8개", "note": "@puleun58-collab" },
+        { "label": "대기 프로젝트", "value": "1건", "note": "fsc-Forecast Q4" },
+        { "label": "이 대시보드", "value": "HG Office", "note": "이번에 추가" }
+      ],
+      "tasks": [
+        { "text": "work-calc-kr 운영 중", "state": "done" },
+        { "text": "solo-ops-tools 운영 중", "state": "done" },
+        { "text": "루트 허브에 HG Office 카드 추가", "state": "done" },
+        { "text": "fsc-Forecast Q4 결과 대기", "state": "warn" }
+      ],
+      "links": [
+        { "label": "work-calc-kr", "note": "직장인 3종 계산기", "url": "https://puleun58-collab.github.io/work-calc-kr/" },
+        { "label": "solo-ops-tools", "note": "SoloOps 계산기", "url": "https://puleun58-collab.github.io/solo-ops-tools/" },
+        { "label": "루트 허브", "note": "puleun58-collab.github.io", "url": "https://puleun58-collab.github.io/" },
+        { "label": "GitHub", "note": "@puleun58-collab", "url": "https://github.com/puleun58-collab" }
+      ]
+    }
+  ],
+  "deadlines": [
+    { "title": "크몽 5,000원 라인 8건 심사", "due": "2026-12-02", "room": "수익화실", "note": "#870614 외 승인 대기" },
+    { "title": "사파리 홈 화면에 HG Office 추가", "due": "2026-11-30", "room": "스튜디오", "note": "공유 → 홈 화면에 추가" },
+    { "title": "오클챌 12월 오픈 확인", "due": "2026-12-01", "room": "콘텐츠실", "note": "4주차 완주 후 대기" },
+    { "title": "서치어드바이저 소유확인", "due": "2026-11-30", "room": "스튜디오", "note": "루트 메타태그 반영됨" }
+  ],
+  "footnote": "data.json만 갱신하면 이 화면이 그대로 따라옵니다. 매일 08시 브리핑에서 자동 반영."
+}
