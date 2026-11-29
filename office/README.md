@@ -12,12 +12,15 @@ office/
   assets/
     office-room.png       3D 아이소메트릭 남자 작업실 · 하치와레 캐릭터 (1200×1200 정사각, 방 전체가 잘리지 않게 크림 여백 확보)
     office-room.webp      같은 이미지 경량본 (137KB, 우선 로드)
-    apple-touch-icon.png  180×180 (iOS 홈 화면 아이콘 · 정통 하치와레 얼굴 클로즈업:
-                          양쪽 귀 모두 파란색, 이마 가운데 대칭 V자(8자) 하얀 가르마)
-    hachiware-icon-180.png 같은 180×180 아이콘의 새 파일명 사본. iOS가 apple-touch-icon.png
+    apple-touch-icon.png  180×180 (iOS 홈 화면 아이콘 · 방 안 하치와레와 같은 얼굴:
+                          파란 머리는 눈썹 위에서 끝나고, 눈·볼·턱은 전부 흰색.
+                          이마 가운데는 얕고 작은 ∧자 흰 가르마 하나뿐 — 파란 부분이
+                          눈 옆으로 내려오는 깊은 V자(고양이상)는 금지)
+    hachiware-icon-v5.png  같은 180×180 아이콘의 새 파일명 사본. iOS가 apple-touch-icon.png
                           구버전을 캐시하는 문제를 피하려고 index.html 은 이 파일을 절대 URL로 가리킵니다.
-                          아이콘을 바꿀 때는 이 파일도 새 사본으로 교체하세요.
-    아이콘·방 이미지를 바꿀 때는 index.html·manifest.webmanifest 의 `?v=` 숫자도 함께 올립니다(현재 v=4).
+                          아이콘을 바꿀 때는 파일명의 v 번호를 올린 새 사본으로 교체하세요.
+    아이콘을 바꿀 때는 index.html·manifest.webmanifest 의 `?v=` 숫자도 함께 올립니다(현재 아이콘 v=5).
+    hachiware-icon-180.png 이전(v4) 아이콘 사본 — 지금 화면에서는 쓰지 않음(롤백용).
     icon-192.png / icon-512.png
     icon-maskable-512.png  안드로이드 마스커블(원형 마스크 대응, 여백 넓은 버전)
 ```
@@ -49,6 +52,6 @@ GitHub Pages는 푸시 후 보통 30~60초에 배포되고, CDN 캐시 때문에
 + `apple-mobile-web-app-title=HG Office` + `apple-touch-icon` 이 걸려 있어 전체 화면
 앱처럼 열립니다.
 
-아이콘 링크는 `sizes="180x180"` + 절대 URL(`https://puleun58-collab.github.io/office/assets/hachiware-icon-180.png`)
+아이콘 링크는 `sizes="180x180"` + 절대 URL(`https://puleun58-collab.github.io/office/assets/hachiware-icon-v5.png`)
 로 걸려 있습니다. 루트에도 같은 이미지를 `apple-touch-icon.png` 로 두어, 사파리가 사이트 루트에서
 자동으로 찾는 기본 경로(`/apple-touch-icon.png`)도 최신 아이콘을 가리키게 했습니다.
