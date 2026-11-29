@@ -10,9 +10,9 @@ office/
   data.json               수치·마감·바로가기 데이터 (매일 갱신하는 파일)
   manifest.webmanifest    PWA 설정 (홈 화면 추가)
   assets/
-    office-room.png       3D 아이소메트릭 남자 작업실 · 치이카와 캐릭터 (1440×1080, 밝은 미드센추리 작업실)
-    office-room.webp      같은 이미지 경량본 (168KB, 우선 로드)
-    apple-touch-icon.png  180×180 (iOS 홈 화면 아이콘 · 전용 치이카와 얼굴 클로즈업)
+    office-room.png       3D 아이소메트릭 남자 작업실 · 하치와레 캐릭터 (1200×1200 정사각, 방 전체가 잘리지 않게 크림 여백 확보)
+    office-room.webp      같은 이미지 경량본 (161KB, 우선 로드)
+    apple-touch-icon.png  180×180 (iOS 홈 화면 아이콘 · 하치와레 얼굴 클로즈업)
     icon-192.png / icon-512.png
     icon-maskable-512.png  안드로이드 마스커블(원형 마스크 대응, 여백 넓은 버전)
 ```
@@ -25,7 +25,8 @@ office/
 
 - `snapshot` / `snapshotLabel` — 기준일 (예: `2026-11-30`, `11.30`)
 - `stats` — 히어로 카드의 요약 알약 3개 (`tone`: `ok` | `warn` | `muted`)
-- `rooms[]` — 5개 파트. `pin.x`/`pin.y`(0–100%), `pin.label`(`top`/`bottom`/`left`/`right`)
+- `rooms[]` — 5개 파트. `pin.x`/`pin.y`만으로 지도 위 알약(pill) 위치를 정합니다(0–100%).
+  알약은 `이모지 + 방 이름` 한 덩어리이고, 우측 상단 작은 점이 상태(초록 정상 / 금색 주의 / 빨강 경보, `alert` 또는 `status`의 `warn`에서 자동)
   - `metrics` — 지표 타일 (2열)
   - `tasks` — 할 일 (`state`: `done` | `todo` | `warn`)
   - `links` — 바로가기 버튼 (`url` 은 검증된 주소만)

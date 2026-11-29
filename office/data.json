@@ -33,9 +33,8 @@
       "zone": "모니터·책상",
       "tagline": "네이버 클립 · 블로그 · 오클챌 — 하루 5회 발행 라인",
       "pin": {
-        "x": 37,
-        "y": 47,
-        "label": "bottom"
+        "x": 50,
+        "y": 66
       },
       "alert": false,
       "status": [
@@ -121,9 +120,8 @@
       "zone": "트로피·금고 코너",
       "tagline": "크몽 · Gumroad · 미리캔버스 — 판매중 1건 · 승인 대기 8건",
       "pin": {
-        "x": 71,
-        "y": 52,
-        "label": "left"
+        "x": 20,
+        "y": 85
       },
       "alert": true,
       "status": [
@@ -205,9 +203,8 @@
       "zone": "선물상자·택배 코너",
       "tagline": "네이버페이 · 무신사 · 체험단 — 오늘 8건 신청",
       "pin": {
-        "x": 85,
-        "y": 63,
-        "label": "left"
+        "x": 81,
+        "y": 85
       },
       "alert": false,
       "status": [
@@ -294,9 +291,8 @@
       "zone": "다트·보드 코너",
       "tagline": "공모전 · 경품 전수 접수 — 매일 09:00 루틴",
       "pin": {
-        "x": 88,
-        "y": 30,
-        "label": "left"
+        "x": 79,
+        "y": 11
       },
       "alert": false,
       "status": [
@@ -368,9 +364,8 @@
       "zone": "노트북·미니서버",
       "tagline": "계산기 3종 · 루트 허브 · GitHub 8개 리포",
       "pin": {
-        "x": 24,
-        "y": 50,
-        "label": "top"
+        "x": 23,
+        "y": 11
       },
       "alert": false,
       "status": [
