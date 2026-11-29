@@ -386,8 +386,8 @@
    "zone": "모니터·책상",
    "tagline": "네이버 클립 · 블로그 · 오클챌 — 하루 5회 발행 라인",
    "pin": {
-    "x": 25,
-    "y": 52,
+    "x": 22,
+    "y": 58,
     "label": "top"
    },
    "alert": false,
@@ -474,8 +474,8 @@
    "zone": "차트·금고 코너",
    "tagline": "크몽 · Gumroad · 미리캔버스 — 승인 대기 9건 라인",
    "pin": {
-    "x": 55,
-    "y": 24,
+    "x": 66,
+    "y": 40,
     "label": "top"
    },
    "alert": true,
@@ -558,8 +558,8 @@
    "zone": "선물상자·택배 코너",
    "tagline": "네이버페이 · 무신사 · 체험단 — 오늘 8건 신청",
    "pin": {
-    "x": 78,
-    "y": 50,
+    "x": 80,
+    "y": 52,
     "label": "left"
    },
    "alert": false,
@@ -647,9 +647,9 @@
    "zone": "다트·보드 코너",
    "tagline": "공모전 · 경품 전수 접수 — 매일 09:00 루틴",
    "pin": {
-    "x": 83,
-    "y": 22,
-    "label": "left"
+    "x": 74,
+    "y": 15,
+    "label": "right"
    },
    "alert": false,
    "status": [
@@ -945,8 +945,11 @@
       t.setAttribute("aria-selected", on ? "true" : "false");
       if(on){
         var bar = $("tabs");
-        var left = t.offsetLeft - 20;
-        bar.scrollTo({left: Math.max(0, left), behavior: "smooth"});
+        var br = bar.getBoundingClientRect();
+        var tr = t.getBoundingClientRect();
+        if(tr.left < br.left + 6 || tr.right > br.right - 6){
+          bar.scrollTo({left: bar.scrollLeft + (tr.left - br.left) - 18, behavior: "smooth"});
+        }
       }
     });
     Array.prototype.forEach.call($("pins").querySelectorAll(".pin"), function(p){
