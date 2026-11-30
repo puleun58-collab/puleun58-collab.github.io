@@ -422,10 +422,10 @@
 
     <div class="filters" role="group" aria-label="목록 필터">
       <button class="fchip" type="button" id="filterAll" aria-pressed="true"><span class="em">🏢</span>전체 파트</button>
-      <button class="fchip" type="button" id="filterFocus" aria-pressed="false"><span class="em">📌</span>확인·대기<span class="fcount" id="focusCount">0</span></button>
+      <button class="fchip" type="button" id="filterFocus" aria-pressed="false"><span class="em">📌</span>확인 · 대기<span class="fcount" id="focusCount">0</span></button>
     </div>
 
-    <section class="focuswrap" id="focus" hidden aria-label="확인·대기 모아보기" aria-live="polite">
+    <section class="focuswrap" id="focus" hidden aria-label="확인 · 대기 모아보기" aria-live="polite">
       <div class="sec-head">
         <h3>📌 지금 확인할 것<span class="count" id="focusHeadCount">0</span></h3>
         <span class="hint">탭하면 그 파트가 열려요</span>
@@ -1493,7 +1493,7 @@ var FALLBACK = {
         }).join("") + '</div></div>';
     }
     if(f.items.length){
-      html += '<div class="fgroup"><h4 class="fgroup-h">확인·대기</h4><div class="rows">' +
+      html += '<div class="fgroup"><h4 class="fgroup-h">확인 · 대기</h4><div class="rows">' +
         f.items.map(function(t){
           return '<button class="row' + (t.state === "warn" ? " is-warn" : "") + '" type="button" data-room="' + esc(t.roomId) + '">' +
             '<span class="tile">' + esc(t.emoji) + '</span><span class="body"><span class="name">' + esc(t.title) + '</span>' +
