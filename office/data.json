@@ -3,7 +3,7 @@
  "owner": "하건님",
  "snapshot": "2026-11-30",
  "snapshotLabel": "11.30",
- "updatedLabel": "22:37 기준",
+ "updatedLabel": "22:40 기준",
  "highlights": {
   "date": "2026-11-30",
   "label": "11.30",
@@ -342,23 +342,7 @@
      "note": "구자욱 FA · 4컷 · 오렌지 · 태그 5개"
     }
    ],
-   "progress": [
-    {
-     "label": "클립 팔로워",
-     "value": 41,
-     "target": 1000,
-     "unit": "명",
-     "note": "광고 인센티브 요건 1,000명"
-    },
-    {
-     "label": "90일 유효 조회수",
-     "value": 11862,
-     "target": 3000000,
-     "unit": "회",
-     "goalLabel": "300만 뷰",
-     "note": "최근 7일 11,862회 · 콘텐츠 76편"
-    }
-   ],
+   "progress": [],
    "clipGoal": {
     "title": "클립 90일 300만 뷰",
     "days": 90,

@@ -498,6 +498,7 @@
     display:grid; place-items:center; cursor:pointer;
   }
   .s-clear:active{transform:scale(.92)}
+  .s-clear[hidden]{display:none}
   .q-empty{
     margin-top:10px; padding:15px 16px; border-radius:var(--r-md); text-align:center;
     background:rgba(255,253,248,.78); border:1px dashed rgba(93,72,44,.24);
@@ -737,7 +738,7 @@ var FALLBACK = {
  "owner": "하건님",
  "snapshot": "2026-11-30",
  "snapshotLabel": "11.30",
- "updatedLabel": "22:37 기준",
+ "updatedLabel": "22:40 기준",
  "highlights": {
   "date": "2026-11-30",
   "label": "11.30",
@@ -1076,23 +1077,7 @@ var FALLBACK = {
      "note": "구자욱 FA · 4컷 · 오렌지 · 태그 5개"
     }
    ],
-   "progress": [
-    {
-     "label": "클립 팔로워",
-     "value": 41,
-     "target": 1000,
-     "unit": "명",
-     "note": "광고 인센티브 요건 1,000명"
-    },
-    {
-     "label": "90일 유효 조회수",
-     "value": 11862,
-     "target": 3000000,
-     "unit": "회",
-     "goalLabel": "300만 뷰",
-     "note": "최근 7일 11,862회 · 콘텐츠 76편"
-    }
-   ],
+   "progress": [],
    "clipGoal": {
     "title": "클립 90일 300만 뷰",
     "days": 90,
@@ -1717,6 +1702,9 @@ var FALLBACK = {
  ]
 };
 
+  /* ---------- 체크리스트(localStorage) ---------- */
+  /* state 초기화보다 먼저 선언해야 합니다(var 호이스팅으로 undefined가 되지 않도록) */
+  var CHECK_KEY = "hgoffice.checks.v1";
   var state = { data: null, roomId: null, offline: false, filter: "all", clicksBound: false,
     q: "", checks: loadChecks(), briOpen: false, showDone: false };
 
@@ -1764,7 +1752,6 @@ var FALLBACK = {
   }
 
   /* ---------- 체크리스트(localStorage) · 검색어 · 비율 ---------- */
-  var CHECK_KEY = "hgoffice.checks.v1";
   function loadChecks(){
     try{
       var raw = localStorage.getItem(CHECK_KEY);
@@ -2288,6 +2275,16 @@ var FALLBACK = {
 
     var hits = 0;
     for(var kk in per){ hits += per[kk]; }
+
+    /* 열린 실 패널 안에서도 맞는 항목이 없는 묶음은 접습니다 */
+    Array.prototype.forEach.call(document.querySelectorAll("#panel .block"), function(bl){
+      var items = bl.querySelectorAll("[data-q]");
+      if(!items.length) return;
+      var vis = 0;
+      Array.prototype.forEach.call(items, function(it){ if(!it.classList.contains("q-hide")) vis++; });
+      if(on && vis === 0) bl.classList.add("q-hide");
+      else bl.classList.remove("q-hide");
+    });
     var emptyEl = $("searchEmpty");
     if(emptyEl){
       emptyEl.hidden = !(on && hits === 0);
