@@ -1839,8 +1839,9 @@ var FALLBACK = {
     var cur = rail.querySelector('[data-state="now"]');
     if(cur){
       requestAnimationFrame(function(){
+        var railW = rail.clientWidth || 0;
         var left = cur.getBoundingClientRect().left - rail.getBoundingClientRect().left + rail.scrollLeft;
-        rail.scrollLeft = Math.max(0, left - 14);
+        rail.scrollLeft = Math.max(0, left - Math.max(14, (railW - 76) / 2));
       });
     }
   }
