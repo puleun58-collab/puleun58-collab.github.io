@@ -229,10 +229,13 @@
   .bri-item{display:flex; align-items:flex-start; gap:9px; padding:9px 8px}
   .bri-item + .bri-item{border-top:1px solid rgba(93,72,44,.07)}
   .bri-num{width:18px; height:18px; flex:0 0 18px; border-radius:50%; background:var(--accent-soft);
-    color:#A2732F; font-size:10px; font-weight:900; display:grid; place-items:center; margin-top:1px}
+    color:#A2732F; font-size:10px; font-weight:900; display:grid; place-items:center; margin-top:0}
   .bri-b{flex:1; min-width:0}
-  .bri-tag{display:inline-block; font-size:9.5px; font-weight:900; letter-spacing:-.01em; color:#8A6A33;
-    background:rgba(201,160,99,.16); border-radius:999px; padding:2px 7px; margin-bottom:3px}
+  /* 순번 동그라미(18px)와 카테고리 뱃지를 같은 수평 중심선에 맞춤:
+     뱃지를 18px 높이 라인으로 감싸 위아래 중앙 정렬 → 두 상자의 중심 y가 같아진다 */
+  .bri-cat{display:flex; align-items:center; height:18px; margin:0 0 3px}
+  .bri-tag{display:inline-flex; align-items:center; flex:0 0 auto; font-size:9.5px; line-height:1; font-weight:900; letter-spacing:-.01em; color:#8A6A33;
+    background:rgba(201,160,99,.16); border-radius:999px; padding:2px 7px; white-space:nowrap}
   .bri-tt{display:block; font-size:12.5px; font-weight:800; letter-spacing:-.01em; line-height:1.4}
   .bri-n{display:block; font-size:10.5px; color:var(--muted); font-weight:600; margin-top:2px; line-height:1.45}
 
@@ -1435,7 +1438,9 @@ var FALLBACK = {
     var rows = items.map(function(it, i){
       return '<div class="bri-item"><span class="bri-num">' + (i + 1) + '</span>' +
         '<span class="bri-b">' +
-          (it.tag ? '<span class="bri-tag">' + esc(it.tag) + '</span>' : "") +
+          '<span class="bri-cat">' +
+            (it.tag ? '<span class="bri-tag">' + esc(it.tag) + '</span>' : "") +
+          '</span>' +
           '<span class="bri-tt">' + esc(it.title || "") + '</span>' +
           (it.note ? '<span class="bri-n">' + esc(it.note) + '</span>' : "") +
         '</span></div>';
