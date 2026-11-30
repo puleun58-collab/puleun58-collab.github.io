@@ -31,8 +31,15 @@ def load_data() -> dict:
     return json.loads(DATA.read_text(encoding="utf-8"))
 
 
-def dump_block(data: dict) -> str:
-    return json.dumps(data, ensure_ascii=False, indent=1)
+def dump_block(data: dict, indent: str = "") -> str:
+    """data 를 `var FALLBACK = {...};` 로 감싼 본문으로 만듭니다.
+
+    indent 가 있으면 둘째 줄부터 같은 들여쓰기를 붙여, 닫는 `};` 가
+    시작 줄과 같은 들여쓰기 위치에 오도록 합니다(정규식이 그 줄에서 멈춤).
+    """
+    lines = json.dumps(data, ensure_ascii=False, indent=1).split("\n")
+    body = lines[0] + "\n" + "\n".join(indent + ln for ln in lines[1:])
+    return indent + "var FALLBACK = " + body + ";"
 
 
 def find_fallback(html: str) -> tuple[re.Match, dict | None]:
@@ -55,7 +62,7 @@ def main(argv: list[str]) -> int:
     m, current = find_fallback(html)
 
     indent = m.group("indent")
-    new_block = indent + "var FALLBACK = " + dump_block(data) + ";"
+    new_block = dump_block(data, indent)
 
     if check_only:
         ok = current == data
