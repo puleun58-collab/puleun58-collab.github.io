@@ -245,7 +245,7 @@
     {
      "label": "Gumroad 공개",
      "value": "13종",
-     "note": "매출 $0"
+     "note": "매출 $0 · 11/30 답글5·포스트1·핀3"
     },
     {
      "label": "미리캔버스",
@@ -273,7 +273,7 @@
      "value": 0,
      "target": 1,
      "unit": "건",
-     "note": "공개 13종 · X·Pinterest 유입 운영 중"
+     "note": "공개 13종 · X·Pinterest 45핀 유입 운영 중"
     }
    ],
    "tasks": [
@@ -286,7 +286,7 @@
      "state": "warn"
     },
     {
-     "text": "Gumroad 유입 운영 — X 50포스트 · Pinterest 42핀",
+     "text": "Gumroad 유입 운영 — X 70포스트 · Pinterest 45핀",
      "state": "done"
     },
     {
