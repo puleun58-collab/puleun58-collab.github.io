@@ -1503,7 +1503,7 @@ var FALLBACK = {
  ]
 };
 
-  var state = { data: null, roomId: null, offline: false, filter: "all" };
+  var state = { data: null, roomId: null, offline: false, filter: "all", clicksBound: false };
 
   var $ = function(id){ return document.getElementById(id); };
   var esc = function(v){
@@ -1920,16 +1920,22 @@ var FALLBACK = {
     state.filter = f;
     if(f === "focus" && state.roomId) selectRoom(null);
     renderFocus();
+    bindClicks();
     applyView();
   }
 
+  /* [data-room] 요소는 render()/renderFocus() 때마다 새로 그려지므로,
+     문서 단위 이벤트 위임으로 한 번만 묶습니다(다시 그려진 항목도 클릭이 살아 있습니다). */
   function bindClicks(){
-    Array.prototype.forEach.call(document.querySelectorAll("[data-room]"), function(el){
-      el.addEventListener("click", function(){
-        var raw = el.getAttribute("data-room");
-        if(raw === "" && state.filter === "focus") setFilter("all");
-        selectRoom(raw || null);
-      });
+    if(state.clicksBound) return;
+    state.clicksBound = true;
+    document.addEventListener("click", function(ev){
+      var node = ev.target;
+      var el = node && node.closest ? node.closest("[data-room]") : null;
+      if(!el || !document.documentElement.contains(el)) return;
+      var raw = el.getAttribute("data-room");
+      if(raw === "" && state.filter === "focus") setFilter("all");
+      selectRoom(raw || null);
     });
   }
 
